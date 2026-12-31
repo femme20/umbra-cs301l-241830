@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-31T09:04:32.955Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "runtime": {
+    "release": "local",
+    "node": "Gamma29",
+    "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+    "modelVersion": "logit-1"
+  },
+  "checks": [
+    {
+      "check": "health release identity and response headers",
+      "ok": true,
+      "status": 200,
+      "release": "local",
+      "node": "Gamma29",
+      "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+      "modelVersion": "logit-1",
+      "xRelease": "local"
+    },
+    {
+      "check": "missing token returns 401 with requestId",
+      "ok": true,
+      "status": 401,
+      "requestIdPresent": true
+    },
+    {
+      "check": "catalogue and trained-model metadata",
+      "ok": true,
+      "status": 200,
+      "stationCount": 12,
+      "modelVersion": "logit-1",
+      "windDivisor": 25,
+      "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931"
+    },
+    {
+      "check": "comparison exposes threshold policy",
+      "ok": true,
+      "status": 200,
+      "policyThreshold": 0.7,
+      "policySites": [
+        "Astore",
+        "Chitral",
+        "Eagle",
+        "Kaghan"
+      ]
+    },
+    {
+      "check": "blank extra rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "bad extra rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "blank historical version rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "negative historical version rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "float historical version rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "blank upto rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "invalid campaign identifier rejected",
+      "ok": true,
+      "status": 400,
+      "requestIdPresent": true
+    },
+    {
+      "check": "cache cold warm post-write and historical bypass",
+      "ok": true,
+      "statuses": [
+        "OFF",
+        "OFF",
+        "OFF",
+        "BYPASS"
+      ],
+      "mode": "Redis is not configured in this offline run; Redis cold/warm/invalidation still require the Compose profile."
+    },
+    {
+      "check": "role separation returns 403",
+      "ok": true,
+      "status": 403,
+      "requestIdPresent": true
+    },
+    {
+      "check": "replay returns original result with replay marker",
+      "ok": true,
+      "firstOutcome": "accepted",
+      "replayOutcome": "replayed",
+      "version": 2
+    },
+    {
+      "check": "events cutoff exports the requested prefix",
+      "ok": true,
+      "status": 200,
+      "eventCount": 1,
+      "lastVersion": 1
+    }
+  ],
+  "summary": {
+    "passed": 15,
+    "failed": 0
+  },
+  "note": "No bearer token or password is included in this report."
+}

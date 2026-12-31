@@ -1,0 +1,1481 @@
+{
+  "methodology": {
+    "devSplit": "Fit nights 1-75 (900 rows); development nights 76-90 (180 rows)",
+    "finalSplit": "Final fit nights 1-90 (1,080 rows); untouched final test nights 91-120 (360 rows)",
+    "logistic": "Batch-order online gradient updates over rows in archive order; 160 epochs; learning rate 0.025; features [1, cloud/100, humidity/100, wind/25]",
+    "cloudTable": "Five equal-width cloud-cover bins [0,20), [20,40), [40,60), [60,80), [80,100]; each prediction is the fit-split usable fraction in that bin; empty fit bin falls back to fit-split mean",
+    "brier": "Arithmetic mean of (forecast - usable)^2; lower is better"
+  },
+  "models": {
+    "constant": {
+      "dev": {
+        "n": 180,
+        "brier": 0.2492888888888894,
+        "observedUsableFraction": 0.5277777777777778,
+        "bands": [
+          {
+            "interval": "[0.0, 0.2)",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          },
+          {
+            "interval": "[0.2, 0.4)",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          },
+          {
+            "interval": "[0.4, 0.6)",
+            "n": 180,
+            "empty": false,
+            "meanPredicted": 0.5199999999999997,
+            "observedFraction": 0.5277777777777778
+          },
+          {
+            "interval": "[0.6, 0.8)",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          },
+          {
+            "interval": "[0.8, 1.0]",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          }
+        ],
+        "byZone": {
+          "C": {
+            "n": 45,
+            "brier": 0.25084444444444454,
+            "observedFraction": 0.4888888888888889,
+            "meanPredicted": 0.5199999999999997
+          },
+          "E": {
+            "n": 45,
+            "brier": 0.2464,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.5199999999999997
+          },
+          "N": {
+            "n": 45,
+            "brier": 0.2499555555555557,
+            "observedFraction": 0.5111111111111111,
+            "meanPredicted": 0.5199999999999997
+          },
+          "W": {
+            "n": 45,
+            "brier": 0.2499555555555557,
+            "observedFraction": 0.5111111111111111,
+            "meanPredicted": 0.5199999999999997
+          }
+        },
+        "byStation": {
+          "Astore": {
+            "n": 15,
+            "brier": 0.24906666666666666,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Bannu": {
+            "n": 15,
+            "brier": 0.2544,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Chitral": {
+            "n": 15,
+            "brier": 0.25706666666666667,
+            "observedFraction": 0.3333333333333333,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Dadu": {
+            "n": 15,
+            "brier": 0.2544,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Eagle": {
+            "n": 15,
+            "brier": 0.24639999999999998,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Fateh": {
+            "n": 15,
+            "brier": 0.2544,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Gul": {
+            "n": 15,
+            "brier": 0.24106666666666665,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Haro": {
+            "n": 15,
+            "brier": 0.24106666666666665,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Indus": {
+            "n": 15,
+            "brier": 0.24106666666666665,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Jhelum": {
+            "n": 15,
+            "brier": 0.2437333333333333,
+            "observedFraction": 0.6666666666666666,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Kaghan": {
+            "n": 15,
+            "brier": 0.2624,
+            "observedFraction": 0.2,
+            "meanPredicted": 0.5199999999999998
+          },
+          "Loralai": {
+            "n": 15,
+            "brier": 0.24639999999999998,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.5199999999999998
+          }
+        }
+      },
+      "finalTest": {
+        "n": 360,
+        "brier": 0.2525831618655689,
+        "observedUsableFraction": 0.45,
+        "bands": [
+          {
+            "interval": "[0.0, 0.2)",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          },
+          {
+            "interval": "[0.2, 0.4)",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          },
+          {
+            "interval": "[0.4, 0.6)",
+            "n": 360,
+            "empty": false,
+            "meanPredicted": 0.5212962962962984,
+            "observedFraction": 0.45
+          },
+          {
+            "interval": "[0.6, 0.8)",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          },
+          {
+            "interval": "[0.8, 1.0]",
+            "n": 0,
+            "empty": true,
+            "meanPredicted": null,
+            "observedFraction": null
+          }
+        ],
+        "byZone": {
+          "C": {
+            "n": 90,
+            "brier": 0.255659293552812,
+            "observedFraction": 0.37777777777777777,
+            "meanPredicted": 0.5212962962962967
+          },
+          "E": {
+            "n": 90,
+            "brier": 0.24856052812071322,
+            "observedFraction": 0.5444444444444444,
+            "meanPredicted": 0.5212962962962967
+          },
+          "N": {
+            "n": 90,
+            "brier": 0.2537662894375858,
+            "observedFraction": 0.4222222222222222,
+            "meanPredicted": 0.5212962962962967
+          },
+          "W": {
+            "n": 90,
+            "brier": 0.25234653635116594,
+            "observedFraction": 0.45555555555555555,
+            "meanPredicted": 0.5212962962962967
+          }
+        },
+        "byStation": {
+          "Astore": {
+            "n": 30,
+            "brier": 0.24903377914951988,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Bannu": {
+            "n": 30,
+            "brier": 0.2532930384087791,
+            "observedFraction": 0.43333333333333335,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Chitral": {
+            "n": 30,
+            "brier": 0.2618115569272976,
+            "observedFraction": 0.23333333333333334,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Dadu": {
+            "n": 30,
+            "brier": 0.24761402606310015,
+            "observedFraction": 0.5666666666666667,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Eagle": {
+            "n": 30,
+            "brier": 0.2547127914951989,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Fateh": {
+            "n": 30,
+            "brier": 0.25187328532235936,
+            "observedFraction": 0.4666666666666667,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Gul": {
+            "n": 30,
+            "brier": 0.2575522976680384,
+            "observedFraction": 0.3333333333333333,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Haro": {
+            "n": 30,
+            "brier": 0.24477451989026067,
+            "observedFraction": 0.6333333333333333,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Indus": {
+            "n": 30,
+            "brier": 0.2532930384087791,
+            "observedFraction": 0.43333333333333335,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Jhelum": {
+            "n": 30,
+            "brier": 0.24903377914951988,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Kaghan": {
+            "n": 30,
+            "brier": 0.2490337791495198,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5212962962962959
+          },
+          "Loralai": {
+            "n": 30,
+            "brier": 0.258972050754458,
+            "observedFraction": 0.3,
+            "meanPredicted": 0.5212962962962959
+          }
+        }
+      }
+    },
+    "logit-1": {
+      "dev": {
+        "n": 180,
+        "brier": 0.17469247158173826,
+        "observedUsableFraction": 0.5277777777777778,
+        "bands": [
+          {
+            "interval": "[0.0, 0.2)",
+            "n": 38,
+            "empty": false,
+            "meanPredicted": 0.12828836110700048,
+            "observedFraction": 0.15789473684210525
+          },
+          {
+            "interval": "[0.2, 0.4)",
+            "n": 25,
+            "empty": false,
+            "meanPredicted": 0.288456393778511,
+            "observedFraction": 0.36
+          },
+          {
+            "interval": "[0.4, 0.6)",
+            "n": 32,
+            "empty": false,
+            "meanPredicted": 0.5024439366987785,
+            "observedFraction": 0.46875
+          },
+          {
+            "interval": "[0.6, 0.8)",
+            "n": 36,
+            "empty": false,
+            "meanPredicted": 0.7170644870060694,
+            "observedFraction": 0.5833333333333334
+          },
+          {
+            "interval": "[0.8, 1.0]",
+            "n": 49,
+            "empty": false,
+            "meanPredicted": 0.8899746494675336,
+            "observedFraction": 0.8979591836734694
+          }
+        ],
+        "byZone": {
+          "C": {
+            "n": 45,
+            "brier": 0.1735160865424262,
+            "observedFraction": 0.4888888888888889,
+            "meanPredicted": 0.49466120304749067
+          },
+          "E": {
+            "n": 45,
+            "brier": 0.15497608856043435,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.5553364999891118
+          },
+          "N": {
+            "n": 45,
+            "brier": 0.1521556946236096,
+            "observedFraction": 0.5111111111111111,
+            "meanPredicted": 0.506726518613552
+          },
+          "W": {
+            "n": 45,
+            "brier": 0.21812201660048278,
+            "observedFraction": 0.5111111111111111,
+            "meanPredicted": 0.6118902871724531
+          }
+        },
+        "byStation": {
+          "Astore": {
+            "n": 15,
+            "brier": 0.1695304809296245,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.54231559956228
+          },
+          "Bannu": {
+            "n": 15,
+            "brier": 0.20471230533494783,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5952241411153276
+          },
+          "Chitral": {
+            "n": 15,
+            "brier": 0.20719718458908912,
+            "observedFraction": 0.3333333333333333,
+            "meanPredicted": 0.366000621697687
+          },
+          "Dadu": {
+            "n": 15,
+            "brier": 0.2164208020169345,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.4954226611566607
+          },
+          "Eagle": {
+            "n": 15,
+            "brier": 0.28012326353687594,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.6981311208397514
+          },
+          "Fateh": {
+            "n": 15,
+            "brier": 0.11547942709896535,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.44062621302095906
+          },
+          "Gul": {
+            "n": 15,
+            "brier": 0.09693027302125497,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.6225603262881242
+          },
+          "Haro": {
+            "n": 15,
+            "brier": 0.22182831107396037,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5570049918547162
+          },
+          "Indus": {
+            "n": 15,
+            "brier": 0.06267413833568454,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5915242456445663
+          },
+          "Jhelum": {
+            "n": 15,
+            "brier": 0.12762052750837752,
+            "observedFraction": 0.6666666666666666,
+            "meanPredicted": 0.6683782950916597
+          },
+          "Kaghan": {
+            "n": 15,
+            "brier": 0.1712287168418895,
+            "observedFraction": 0.2,
+            "meanPredicted": 0.38830847525902373
+          },
+          "Loralai": {
+            "n": 15,
+            "brier": 0.22256422869325487,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.540346834937066
+          }
+        }
+      },
+      "finalTest": {
+        "n": 360,
+        "brier": 0.17554924038273875,
+        "observedUsableFraction": 0.45,
+        "bands": [
+          {
+            "interval": "[0.0, 0.2)",
+            "n": 67,
+            "empty": false,
+            "meanPredicted": 0.12028038385066712,
+            "observedFraction": 0.07462686567164178
+          },
+          {
+            "interval": "[0.2, 0.4)",
+            "n": 67,
+            "empty": false,
+            "meanPredicted": 0.30011397116252164,
+            "observedFraction": 0.208955223880597
+          },
+          {
+            "interval": "[0.4, 0.6)",
+            "n": 60,
+            "empty": false,
+            "meanPredicted": 0.48821938502637885,
+            "observedFraction": 0.4
+          },
+          {
+            "interval": "[0.6, 0.8)",
+            "n": 78,
+            "empty": false,
+            "meanPredicted": 0.7166308826547289,
+            "observedFraction": 0.5897435897435898
+          },
+          {
+            "interval": "[0.8, 1.0]",
+            "n": 88,
+            "empty": false,
+            "meanPredicted": 0.8757382706745399,
+            "observedFraction": 0.8295454545454546
+          }
+        ],
+        "byZone": {
+          "C": {
+            "n": 90,
+            "brier": 0.1761816656900426,
+            "observedFraction": 0.37777777777777777,
+            "meanPredicted": 0.5334640722778516
+          },
+          "E": {
+            "n": 90,
+            "brier": 0.1770204115505651,
+            "observedFraction": 0.5444444444444444,
+            "meanPredicted": 0.5623470943490264
+          },
+          "N": {
+            "n": 90,
+            "brier": 0.17371329128782959,
+            "observedFraction": 0.4222222222222222,
+            "meanPredicted": 0.49262502144414355
+          },
+          "W": {
+            "n": 90,
+            "brier": 0.17528159300251792,
+            "observedFraction": 0.45555555555555555,
+            "meanPredicted": 0.5273611625278094
+          }
+        },
+        "byStation": {
+          "Astore": {
+            "n": 30,
+            "brier": 0.16913207594102606,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5480395810862009
+          },
+          "Bannu": {
+            "n": 30,
+            "brier": 0.20646453460588426,
+            "observedFraction": 0.43333333333333335,
+            "meanPredicted": 0.5202452758397315
+          },
+          "Chitral": {
+            "n": 30,
+            "brier": 0.21114979843051715,
+            "observedFraction": 0.23333333333333334,
+            "meanPredicted": 0.49487054749551057
+          },
+          "Dadu": {
+            "n": 30,
+            "brier": 0.13057172774088677,
+            "observedFraction": 0.5666666666666667,
+            "meanPredicted": 0.5745472225927031
+          },
+          "Eagle": {
+            "n": 30,
+            "brier": 0.15024816846064348,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5137986306574959
+          },
+          "Fateh": {
+            "n": 30,
+            "brier": 0.14045798644367918,
+            "observedFraction": 0.4666666666666667,
+            "meanPredicted": 0.47080652596587036
+          },
+          "Gul": {
+            "n": 30,
+            "brier": 0.18682347089872364,
+            "observedFraction": 0.3333333333333333,
+            "meanPredicted": 0.530974446745341
+          },
+          "Haro": {
+            "n": 30,
+            "brier": 0.17278125483034748,
+            "observedFraction": 0.6333333333333333,
+            "meanPredicted": 0.6765467532908603
+          },
+          "Indus": {
+            "n": 30,
+            "brier": 0.1997086955962023,
+            "observedFraction": 0.43333333333333335,
+            "meanPredicted": 0.48360950575154793
+          },
+          "Jhelum": {
+            "n": 30,
+            "brier": 0.21782199337766847,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5396880037903479
+          },
+          "Kaghan": {
+            "n": 30,
+            "brier": 0.11436614469913124,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5438612226150494
+          },
+          "Loralai": {
+            "n": 30,
+            "brier": 0.20706503356815512,
+            "observedFraction": 0.3,
+            "meanPredicted": 0.4504043359658334
+          }
+        }
+      }
+    },
+    "cloud-table-5": {
+      "dev": {
+        "n": 180,
+        "brier": 0.18543827383809258,
+        "observedUsableFraction": 0.5277777777777778,
+        "bands": [
+          {
+            "interval": "[0.0, 0.2)",
+            "n": 26,
+            "empty": false,
+            "meanPredicted": 0.12352941176470589,
+            "observedFraction": 0.15384615384615385
+          },
+          {
+            "interval": "[0.2, 0.4)",
+            "n": 38,
+            "empty": false,
+            "meanPredicted": 0.331521739130435,
+            "observedFraction": 0.2894736842105263
+          },
+          {
+            "interval": "[0.4, 0.6)",
+            "n": 39,
+            "empty": false,
+            "meanPredicted": 0.5222222222222223,
+            "observedFraction": 0.46153846153846156
+          },
+          {
+            "interval": "[0.6, 0.8)",
+            "n": 37,
+            "empty": false,
+            "meanPredicted": 0.7309644670050764,
+            "observedFraction": 0.7837837837837838
+          },
+          {
+            "interval": "[0.8, 1.0]",
+            "n": 40,
+            "empty": false,
+            "meanPredicted": 0.8757396449704151,
+            "observedFraction": 0.825
+          }
+        ],
+        "byZone": {
+          "C": {
+            "n": 45,
+            "brier": 0.17345296319747114,
+            "observedFraction": 0.4888888888888889,
+            "meanPredicted": 0.514336779477213
+          },
+          "E": {
+            "n": 45,
+            "brier": 0.17722404285995713,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.5452141009585317
+          },
+          "N": {
+            "n": 45,
+            "brier": 0.1688171854006023,
+            "observedFraction": 0.5111111111111111,
+            "meanPredicted": 0.5256386724194684
+          },
+          "W": {
+            "n": 45,
+            "brier": 0.22225890389433972,
+            "observedFraction": 0.5111111111111111,
+            "meanPredicted": 0.5981777479783408
+          }
+        },
+        "byStation": {
+          "Astore": {
+            "n": 15,
+            "brier": 0.17425708956729485,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.571107328031169
+          },
+          "Bannu": {
+            "n": 15,
+            "brier": 0.23789311898858154,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5658400507751634
+          },
+          "Chitral": {
+            "n": 15,
+            "brier": 0.2129169838370554,
+            "observedFraction": 0.3333333333333333,
+            "meanPredicted": 0.3994729681027143
+          },
+          "Dadu": {
+            "n": 15,
+            "brier": 0.2083120897551859,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5137338100101406
+          },
+          "Eagle": {
+            "n": 15,
+            "brier": 0.25462650312714313,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.6575858651286898
+          },
+          "Fateh": {
+            "n": 15,
+            "brier": 0.15335035831500488,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.46965984065214506
+          },
+          "Gul": {
+            "n": 15,
+            "brier": 0.09912981600017219,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.6298035603187843
+          },
+          "Haro": {
+            "n": 15,
+            "brier": 0.2506270502412092,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5168454915130456
+          },
+          "Indus": {
+            "n": 15,
+            "brier": 0.10033478457930083,
+            "observedFraction": 0.7333333333333333,
+            "meanPredicted": 0.5808589955511414
+          },
+          "Jhelum": {
+            "n": 15,
+            "brier": 0.1276947200236576,
+            "observedFraction": 0.6666666666666666,
+            "meanPredicted": 0.649136970710405
+          },
+          "Kaghan": {
+            "n": 15,
+            "brier": 0.19594117347741738,
+            "observedFraction": 0.2,
+            "meanPredicted": 0.4121863336421668
+          },
+          "Loralai": {
+            "n": 15,
+            "brier": 0.210175598145089,
+            "observedFraction": 0.6,
+            "meanPredicted": 0.5838706880650965
+          }
+        }
+      },
+      "finalTest": {
+        "n": 360,
+        "brier": 0.18927732517001924,
+        "observedUsableFraction": 0.45,
+        "bands": [
+          {
+            "interval": "[0.0, 0.2)",
+            "n": 61,
+            "empty": false,
+            "meanPredicted": 0.12755102040816338,
+            "observedFraction": 0.11475409836065574
+          },
+          {
+            "interval": "[0.2, 0.4)",
+            "n": 68,
+            "empty": false,
+            "meanPredicted": 0.32432432432432406,
+            "observedFraction": 0.25
+          },
+          {
+            "interval": "[0.4, 0.6)",
+            "n": 75,
+            "empty": false,
+            "meanPredicted": 0.5114155251141553,
+            "observedFraction": 0.29333333333333333
+          },
+          {
+            "interval": "[0.6, 0.8)",
+            "n": 84,
+            "empty": false,
+            "meanPredicted": 0.7393162393162387,
+            "observedFraction": 0.6904761904761905
+          },
+          {
+            "interval": "[0.8, 1.0]",
+            "n": 72,
+            "empty": false,
+            "meanPredicted": 0.8660287081339728,
+            "observedFraction": 0.8055555555555556
+          }
+        ],
+        "byZone": {
+          "C": {
+            "n": 90,
+            "brier": 0.1953534749409465,
+            "observedFraction": 0.37777777777777777,
+            "meanPredicted": 0.5383844985863727
+          },
+          "E": {
+            "n": 90,
+            "brier": 0.19898736919809062,
+            "observedFraction": 0.5444444444444444,
+            "meanPredicted": 0.5570913407508318
+          },
+          "N": {
+            "n": 90,
+            "brier": 0.18672531962402866,
+            "observedFraction": 0.4222222222222222,
+            "meanPredicted": 0.5091369876105686
+          },
+          "W": {
+            "n": 90,
+            "brier": 0.17604313691701318,
+            "observedFraction": 0.45555555555555555,
+            "meanPredicted": 0.5359145260602669
+          }
+        },
+        "byStation": {
+          "Astore": {
+            "n": 30,
+            "brier": 0.17832138553797316,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5627605091453066
+          },
+          "Bannu": {
+            "n": 30,
+            "brier": 0.19345341106045127,
+            "observedFraction": 0.43333333333333335,
+            "meanPredicted": 0.5334670301376451
+          },
+          "Chitral": {
+            "n": 30,
+            "brier": 0.243056204418222,
+            "observedFraction": 0.23333333333333334,
+            "meanPredicted": 0.49729770200725
+          },
+          "Dadu": {
+            "n": 30,
+            "brier": 0.13034632304727398,
+            "observedFraction": 0.5666666666666667,
+            "meanPredicted": 0.5719160168949023
+          },
+          "Eagle": {
+            "n": 30,
+            "brier": 0.15635461415261478,
+            "observedFraction": 0.4,
+            "meanPredicted": 0.5115160388978495
+          },
+          "Fateh": {
+            "n": 30,
+            "brier": 0.1862382706723145,
+            "observedFraction": 0.4666666666666667,
+            "meanPredicted": 0.4533203517187449
+          },
+          "Gul": {
+            "n": 30,
+            "brier": 0.21265789735734325,
+            "observedFraction": 0.3333333333333333,
+            "meanPredicted": 0.5459397768569669
+          },
+          "Haro": {
+            "n": 30,
+            "brier": 0.16039917372326506,
+            "observedFraction": 0.6333333333333333,
+            "meanPredicted": 0.6460933561819339
+          },
+          "Indus": {
+            "n": 30,
+            "brier": 0.2222116304631124,
+            "observedFraction": 0.43333333333333335,
+            "meanPredicted": 0.5019067240253767
+          },
+          "Jhelum": {
+            "n": 30,
+            "brier": 0.2503246631986922,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5718603143518171
+          },
+          "Kaghan": {
+            "n": 30,
+            "brier": 0.13209815187433413,
+            "observedFraction": 0.5333333333333333,
+            "meanPredicted": 0.5551021183501358
+          },
+          "Loralai": {
+            "n": 30,
+            "brier": 0.2058661765346394,
+            "observedFraction": 0.3,
+            "meanPredicted": 0.47040212045619384
+          }
+        }
+      }
+    }
+  },
+  "planning": {
+    "constantForecast": {
+      "probability": 0.5212962962962963,
+      "plan": {
+        "sites": [
+          "Bannu",
+          "Dadu",
+          "Gul",
+          "Indus",
+          "Jhelum"
+        ],
+        "cost": 13,
+        "score": 0.3062436941090215,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishing": [
+              "W",
+              "C"
+            ],
+            "probability": 0.7708427640603566,
+            "gain": 0.014800181069958847
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.011259999999999997
+          },
+          {
+            "pair": "H1/H4",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.023503961776024998
+          },
+          {
+            "pair": "H1/H5",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.014957066584743179
+          },
+          {
+            "pair": "H1/H6",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.011751980888012499
+          },
+          {
+            "pair": "H1/H7",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.0074785332923715895
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishing": [
+              "W"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.015013333333333333
+          },
+          {
+            "pair": "H2/H4",
+            "distinguishing": [
+              "W",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.03133861570136666
+          },
+          {
+            "pair": "H2/H5",
+            "distinguishing": [
+              "W",
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.9474869612165027,
+            "gain": 0.021223707931249662
+          },
+          {
+            "pair": "H2/H6",
+            "distinguishing": [
+              "W",
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.9474869612165027,
+            "gain": 0.016675770517410447
+          },
+          {
+            "pair": "H2/H7",
+            "distinguishing": [
+              "W",
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.9474869612165027,
+            "gain": 0.010611853965624831
+          },
+          {
+            "pair": "H3/H4",
+            "distinguishing": [
+              "N",
+              "E"
+            ],
+            "probability": 0.7708427640603566,
+            "gain": 0.030525373456790118
+          },
+          {
+            "pair": "H3/H5",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.02243559987711477
+          },
+          {
+            "pair": "H3/H6",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.01762797133201875
+          },
+          {
+            "pair": "H3/H7",
+            "distinguishing": [
+              "C",
+              "N",
+              "E"
+            ],
+            "probability": 0.8903015824251892,
+            "gain": 0.011217799938557385
+          },
+          {
+            "pair": "H4/H5",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.016055925925925925
+          },
+          {
+            "pair": "H4/H6",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.01261537037037037
+          },
+          {
+            "pair": "H4/H7",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.008027962962962962
+          },
+          {
+            "pair": "H5/H6",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          },
+          {
+            "pair": "H5/H7",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.005108703703703704
+          },
+          {
+            "pair": "H6/H7",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.5212962962962963,
+            "gain": 0.004013981481481481
+          }
+        ],
+        "examined": 996
+      }
+    },
+    "logit1": {
+      "plan": {
+        "sites": [
+          "Bannu",
+          "Chitral",
+          "Dadu",
+          "Jhelum",
+          "Kaghan"
+        ],
+        "cost": 14,
+        "score": 0.36843034201446984,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishing": [
+              "W"
+            ],
+            "probability": 0.8817080635951409,
+            "gain": 0.016928794821026705
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.019100282890591742
+          },
+          {
+            "pair": "H1/H4",
+            "distinguishing": [
+              "C",
+              "E"
+            ],
+            "probability": 0.9335916588264003,
+            "gain": 0.024646819793016965
+          },
+          {
+            "pair": "H1/H5",
+            "distinguishing": [
+              "C",
+              "E"
+            ],
+            "probability": 0.9335916588264003,
+            "gain": 0.015684339868283523
+          },
+          {
+            "pair": "H1/H6",
+            "distinguishing": [
+              "C",
+              "E",
+              "N"
+            ],
+            "probability": 0.99236935328718,
+            "gain": 0.013099275463390776
+          },
+          {
+            "pair": "H1/H7",
+            "distinguishing": [
+              "C",
+              "E",
+              "N"
+            ],
+            "probability": 0.99236935328718,
+            "gain": 0.008335902567612312
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishing": [
+              "W",
+              "C"
+            ],
+            "probability": 0.986310352901099,
+            "gain": 0.028405738163551655
+          },
+          {
+            "pair": "H2/H4",
+            "distinguishing": [
+              "W",
+              "C",
+              "E"
+            ],
+            "probability": 0.9921444287291403,
+            "gain": 0.03492348389126574
+          },
+          {
+            "pair": "H2/H5",
+            "distinguishing": [
+              "W",
+              "C",
+              "E"
+            ],
+            "probability": 0.9921444287291403,
+            "gain": 0.022224035203532742
+          },
+          {
+            "pair": "H2/H6",
+            "distinguishing": [
+              "W",
+              "C",
+              "E",
+              "N"
+            ],
+            "probability": 0.9990973560243191,
+            "gain": 0.017584113466028017
+          },
+          {
+            "pair": "H2/H7",
+            "distinguishing": [
+              "W",
+              "C",
+              "E",
+              "N"
+            ],
+            "probability": 0.9990973560243191,
+            "gain": 0.011189890387472375
+          },
+          {
+            "pair": "H3/H4",
+            "distinguishing": [
+              "E"
+            ],
+            "probability": 0.4261669994772668,
+            "gain": 0.016876213179299764
+          },
+          {
+            "pair": "H3/H5",
+            "distinguishing": [
+              "C",
+              "E"
+            ],
+            "probability": 0.8798923109670354,
+            "gain": 0.02217328623636929
+          },
+          {
+            "pair": "H3/H6",
+            "distinguishing": [
+              "C",
+              "E",
+              "N"
+            ],
+            "probability": 0.9861990327373492,
+            "gain": 0.019526740848199515
+          },
+          {
+            "pair": "H3/H7",
+            "distinguishing": [
+              "C",
+              "E",
+              "N"
+            ],
+            "probability": 0.9861990327373492,
+            "gain": 0.0124261078124906
+          },
+          {
+            "pair": "H4/H5",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.790692259030846,
+            "gain": 0.02435332157815006
+          },
+          {
+            "pair": "H4/H6",
+            "distinguishing": [
+              "C",
+              "N"
+            ],
+            "probability": 0.9759495057794186,
+            "gain": 0.02361797803986193
+          },
+          {
+            "pair": "H4/H7",
+            "distinguishing": [
+              "C",
+              "N"
+            ],
+            "probability": 0.9759495057794186,
+            "gain": 0.015029622389003046
+          },
+          {
+            "pair": "H5/H6",
+            "distinguishing": [
+              "N"
+            ],
+            "probability": 0.8850950561636147,
+            "gain": 0.013630463864919668
+          },
+          {
+            "pair": "H5/H7",
+            "distinguishing": [
+              "N"
+            ],
+            "probability": 0.8850950561636147,
+            "gain": 0.008673931550403424
+          },
+          {
+            "pair": "H6/H7",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          }
+        ],
+        "examined": 996
+      }
+    },
+    "policy70": {
+      "rule": "Forecast > 0.70, decreasing forecast then ASCII ID, accept while budget and limit permit",
+      "plan": {
+        "sites": [
+          "Eagle",
+          "Astore",
+          "Kaghan",
+          "Chitral"
+        ],
+        "cost": 14,
+        "score": 0.28049949433395954,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.019100282890591742
+          },
+          {
+            "pair": "H1/H4",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.02334479019961213
+          },
+          {
+            "pair": "H1/H5",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.014855775581571353
+          },
+          {
+            "pair": "H1/H6",
+            "distinguishing": [
+              "W",
+              "N",
+              "C"
+            ],
+            "probability": 0.9990986373584192,
+            "gain": 0.013188102013131132
+          },
+          {
+            "pair": "H1/H7",
+            "distinguishing": [
+              "W",
+              "N",
+              "C"
+            ],
+            "probability": 0.9990986373584192,
+            "gain": 0.00839242855381072
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.02546704385412232
+          },
+          {
+            "pair": "H2/H4",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.03112638693281617
+          },
+          {
+            "pair": "H2/H5",
+            "distinguishing": [
+              "C"
+            ],
+            "probability": 0.8842723560459139,
+            "gain": 0.019807700775428472
+          },
+          {
+            "pair": "H2/H6",
+            "distinguishing": [
+              "W",
+              "N",
+              "C"
+            ],
+            "probability": 0.9990986373584192,
+            "gain": 0.01758413601750818
+          },
+          {
+            "pair": "H2/H7",
+            "distinguishing": [
+              "W",
+              "N",
+              "C"
+            ],
+            "probability": 0.9990986373584192,
+            "gain": 0.011189904738414294
+          },
+          {
+            "pair": "H3/H4",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          },
+          {
+            "pair": "H3/H5",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          },
+          {
+            "pair": "H3/H6",
+            "distinguishing": [
+              "W",
+              "N"
+            ],
+            "probability": 0.9922113454419035,
+            "gain": 0.01964578463974969
+          },
+          {
+            "pair": "H3/H7",
+            "distinguishing": [
+              "W",
+              "N"
+            ],
+            "probability": 0.9922113454419035,
+            "gain": 0.012501862952567984
+          },
+          {
+            "pair": "H4/H5",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          },
+          {
+            "pair": "H4/H6",
+            "distinguishing": [
+              "W",
+              "N"
+            ],
+            "probability": 0.9922113454419035,
+            "gain": 0.024011514559694067
+          },
+          {
+            "pair": "H4/H7",
+            "distinguishing": [
+              "W",
+              "N"
+            ],
+            "probability": 0.9922113454419035,
+            "gain": 0.015280054719805316
+          },
+          {
+            "pair": "H5/H6",
+            "distinguishing": [
+              "W",
+              "N"
+            ],
+            "probability": 0.9922113454419035,
+            "gain": 0.015280054719805312
+          },
+          {
+            "pair": "H5/H7",
+            "distinguishing": [
+              "W",
+              "N"
+            ],
+            "probability": 0.9922113454419035,
+            "gain": 0.009723671185330653
+          },
+          {
+            "pair": "H6/H7",
+            "distinguishing": [],
+            "probability": 0,
+            "gain": 0
+          }
+        ]
+      }
+    },
+    "interpretation": "A lower archive Brier score is an average predictive improvement, not a guarantee of a different optimum: deployment depends on relative forecasts at stations that distinguish candidate pairs, costs, budget, station limit, and the shared-zone threshold assumption."
+  },
+  "modelRecord": {
+    "population": "120 synthetic nights across 12 named synthetic stations; archive labels represent usable optical readings, not occultation outcomes",
+    "origin": "scripts/generate.cjs, seed 301; the synthetic logit receives a -0.4 shift after night 90",
+    "limits": "Out-of-simulation use is unjustified: the archive is synthetic, small, generated from known covariates, and does not represent a calibrated real-world meteorological population.",
+    "sampleSizeNote": "Final-test station groups contain 30 rows each (for example Chitral n=30); zone groups contain 90 rows when three stations share each zone. Their estimates have substantial sampling variance."
+  }
+}

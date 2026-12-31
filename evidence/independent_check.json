@@ -1,0 +1,1336 @@
+{
+  "verification": "PASS",
+  "implementationIndependence": "This script uses a separate JavaScript math implementation and reads only JSON data; it does not import dist/sky.js or dist/night.js.",
+  "geometry": {
+    "central": {
+      "start": -500,
+      "end": 500,
+      "durationMs": 1000
+    },
+    "tangent": null
+  },
+  "catalogueEnumeration": {
+    "feasibleCombinationsExamined": 996,
+    "optimum": {
+      "sites": [
+        "Bannu",
+        "Chitral",
+        "Dadu",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "cost": 14,
+      "score": 0.36843034201446984,
+      "pairs": [
+        {
+          "left": "H1",
+          "right": "H2",
+          "distinguishing": [
+            "Bannu"
+          ],
+          "p": 0.8817080635951409,
+          "gain": 0.016928794821026705
+        },
+        {
+          "left": "H1",
+          "right": "H3",
+          "distinguishing": [
+            "Chitral"
+          ],
+          "p": 0.8842723560459139,
+          "gain": 0.019100282890591742
+        },
+        {
+          "left": "H1",
+          "right": "H4",
+          "distinguishing": [
+            "Chitral",
+            "Jhelum"
+          ],
+          "p": 0.9335916588264003,
+          "gain": 0.024646819793016965
+        },
+        {
+          "left": "H1",
+          "right": "H5",
+          "distinguishing": [
+            "Chitral",
+            "Dadu",
+            "Jhelum"
+          ],
+          "p": 0.9335916588264003,
+          "gain": 0.015684339868283523
+        },
+        {
+          "left": "H1",
+          "right": "H6",
+          "distinguishing": [
+            "Chitral",
+            "Dadu",
+            "Jhelum",
+            "Kaghan"
+          ],
+          "p": 0.99236935328718,
+          "gain": 0.013099275463390776
+        },
+        {
+          "left": "H1",
+          "right": "H7",
+          "distinguishing": [
+            "Chitral",
+            "Dadu",
+            "Jhelum",
+            "Kaghan"
+          ],
+          "p": 0.99236935328718,
+          "gain": 0.008335902567612312
+        },
+        {
+          "left": "H2",
+          "right": "H3",
+          "distinguishing": [
+            "Bannu",
+            "Chitral"
+          ],
+          "p": 0.986310352901099,
+          "gain": 0.028405738163551655
+        },
+        {
+          "left": "H2",
+          "right": "H4",
+          "distinguishing": [
+            "Bannu",
+            "Chitral",
+            "Jhelum"
+          ],
+          "p": 0.9921444287291403,
+          "gain": 0.03492348389126574
+        },
+        {
+          "left": "H2",
+          "right": "H5",
+          "distinguishing": [
+            "Bannu",
+            "Chitral",
+            "Dadu",
+            "Jhelum"
+          ],
+          "p": 0.9921444287291403,
+          "gain": 0.022224035203532742
+        },
+        {
+          "left": "H2",
+          "right": "H6",
+          "distinguishing": [
+            "Bannu",
+            "Chitral",
+            "Dadu",
+            "Jhelum",
+            "Kaghan"
+          ],
+          "p": 0.9990973560243191,
+          "gain": 0.017584113466028017
+        },
+        {
+          "left": "H2",
+          "right": "H7",
+          "distinguishing": [
+            "Bannu",
+            "Chitral",
+            "Dadu",
+            "Jhelum",
+            "Kaghan"
+          ],
+          "p": 0.9990973560243191,
+          "gain": 0.011189890387472375
+        },
+        {
+          "left": "H3",
+          "right": "H4",
+          "distinguishing": [
+            "Jhelum"
+          ],
+          "p": 0.4261669994772668,
+          "gain": 0.016876213179299764
+        },
+        {
+          "left": "H3",
+          "right": "H5",
+          "distinguishing": [
+            "Dadu",
+            "Jhelum"
+          ],
+          "p": 0.8798923109670354,
+          "gain": 0.02217328623636929
+        },
+        {
+          "left": "H3",
+          "right": "H6",
+          "distinguishing": [
+            "Dadu",
+            "Jhelum",
+            "Kaghan"
+          ],
+          "p": 0.9861990327373492,
+          "gain": 0.019526740848199515
+        },
+        {
+          "left": "H3",
+          "right": "H7",
+          "distinguishing": [
+            "Dadu",
+            "Jhelum",
+            "Kaghan"
+          ],
+          "p": 0.9861990327373492,
+          "gain": 0.0124261078124906
+        },
+        {
+          "left": "H4",
+          "right": "H5",
+          "distinguishing": [
+            "Dadu"
+          ],
+          "p": 0.790692259030846,
+          "gain": 0.02435332157815006
+        },
+        {
+          "left": "H4",
+          "right": "H6",
+          "distinguishing": [
+            "Dadu",
+            "Kaghan"
+          ],
+          "p": 0.9759495057794186,
+          "gain": 0.02361797803986193
+        },
+        {
+          "left": "H4",
+          "right": "H7",
+          "distinguishing": [
+            "Dadu",
+            "Kaghan"
+          ],
+          "p": 0.9759495057794186,
+          "gain": 0.015029622389003046
+        },
+        {
+          "left": "H5",
+          "right": "H6",
+          "distinguishing": [
+            "Kaghan"
+          ],
+          "p": 0.8850950561636147,
+          "gain": 0.013630463864919668
+        },
+        {
+          "left": "H5",
+          "right": "H7",
+          "distinguishing": [
+            "Kaghan"
+          ],
+          "p": 0.8850950561636147,
+          "gain": 0.008673931550403424
+        },
+        {
+          "left": "H6",
+          "right": "H7",
+          "distinguishing": [],
+          "p": 0,
+          "gain": 0
+        }
+      ]
+    },
+    "scoreTolerance": 1e-9
+  },
+  "maximumScaleBenchmark": {
+    "stations": 18,
+    "hypotheses": 10,
+    "limit": 6,
+    "budget": 18,
+    "feasibleCombinationsExamined": 31179,
+    "optimum": {
+      "sites": [
+        "S04",
+        "S09",
+        "S10",
+        "S11",
+        "S13",
+        "S15"
+      ],
+      "cost": 6,
+      "score": 0.3982991672888421,
+      "pairs": [
+        {
+          "left": "H1",
+          "right": "H2",
+          "distinguishing": [],
+          "p": 0,
+          "gain": 0
+        },
+        {
+          "left": "H1",
+          "right": "H3",
+          "distinguishing": [
+            "S09"
+          ],
+          "p": 0.9399327916780879,
+          "gain": 0.003133109305593626
+        },
+        {
+          "left": "H1",
+          "right": "H4",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S11"
+          ],
+          "p": 0.997793192951789,
+          "gain": 0.004434636413119062
+        },
+        {
+          "left": "H1",
+          "right": "H5",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10"
+          ],
+          "p": 0.9980082672446751,
+          "gain": 0.005544490373581528
+        },
+        {
+          "left": "H1",
+          "right": "H6",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S11"
+          ],
+          "p": 0.9994551348546954,
+          "gain": 0.0011105057053941059
+        },
+        {
+          "left": "H1",
+          "right": "H7",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S11",
+            "S13"
+          ],
+          "p": 0.9994551348546954,
+          "gain": 0.0022210114107882118
+        },
+        {
+          "left": "H1",
+          "right": "H8",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9994551348546954,
+          "gain": 0.0033315171161823177
+        },
+        {
+          "left": "H1",
+          "right": "H9",
+          "distinguishing": [
+            "S04",
+            "S11",
+            "S13"
+          ],
+          "p": 0.9713909691275203,
+          "gain": 0.004317293196122313
+        },
+        {
+          "left": "H1",
+          "right": "H10",
+          "distinguishing": [
+            "S04",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9713909691275203,
+          "gain": 0.005396616495152891
+        },
+        {
+          "left": "H2",
+          "right": "H3",
+          "distinguishing": [
+            "S09"
+          ],
+          "p": 0.9399327916780879,
+          "gain": 0.006266218611187252
+        },
+        {
+          "left": "H2",
+          "right": "H4",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S11"
+          ],
+          "p": 0.997793192951789,
+          "gain": 0.008869272826238124
+        },
+        {
+          "left": "H2",
+          "right": "H5",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10"
+          ],
+          "p": 0.9980082672446751,
+          "gain": 0.011088980747163055
+        },
+        {
+          "left": "H2",
+          "right": "H6",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S11"
+          ],
+          "p": 0.9994551348546954,
+          "gain": 0.0022210114107882118
+        },
+        {
+          "left": "H2",
+          "right": "H7",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S11",
+            "S13"
+          ],
+          "p": 0.9994551348546954,
+          "gain": 0.0044420228215764235
+        },
+        {
+          "left": "H2",
+          "right": "H8",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9994551348546954,
+          "gain": 0.006663034232364635
+        },
+        {
+          "left": "H2",
+          "right": "H9",
+          "distinguishing": [
+            "S04",
+            "S11",
+            "S13"
+          ],
+          "p": 0.9713909691275203,
+          "gain": 0.008634586392244625
+        },
+        {
+          "left": "H2",
+          "right": "H10",
+          "distinguishing": [
+            "S04",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9713909691275203,
+          "gain": 0.010793232990305782
+        },
+        {
+          "left": "H3",
+          "right": "H4",
+          "distinguishing": [
+            "S10",
+            "S11"
+          ],
+          "p": 0.9632610352659603,
+          "gain": 0.012843480470212805
+        },
+        {
+          "left": "H3",
+          "right": "H5",
+          "distinguishing": [
+            "S04",
+            "S10"
+          ],
+          "p": 0.9668415960893204,
+          "gain": 0.016114026601488675
+        },
+        {
+          "left": "H3",
+          "right": "H6",
+          "distinguishing": [
+            "S04",
+            "S10",
+            "S11"
+          ],
+          "p": 0.9909290749391161,
+          "gain": 0.00330309691646372
+        },
+        {
+          "left": "H3",
+          "right": "H7",
+          "distinguishing": [
+            "S04",
+            "S10",
+            "S11",
+            "S13"
+          ],
+          "p": 0.9961578696134458,
+          "gain": 0.006641052464089638
+        },
+        {
+          "left": "H3",
+          "right": "H8",
+          "distinguishing": [
+            "S04",
+            "S10",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9961578696134458,
+          "gain": 0.009961578696134458
+        },
+        {
+          "left": "H3",
+          "right": "H9",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S11",
+            "S13"
+          ],
+          "p": 0.9959428592486326,
+          "gain": 0.013279238123315102
+        },
+        {
+          "left": "H3",
+          "right": "H10",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9959428592486326,
+          "gain": 0.016599047654143877
+        },
+        {
+          "left": "H4",
+          "right": "H5",
+          "distinguishing": [
+            "S04",
+            "S11"
+          ],
+          "p": 0.9324566454025227,
+          "gain": 0.020721258786722728
+        },
+        {
+          "left": "H4",
+          "right": "H6",
+          "distinguishing": [
+            "S04"
+          ],
+          "p": 0.7530979676060546,
+          "gain": 0.003347102078249132
+        },
+        {
+          "left": "H4",
+          "right": "H7",
+          "distinguishing": [
+            "S04",
+            "S13"
+          ],
+          "p": 0.8954208314151426,
+          "gain": 0.007959296279245713
+        },
+        {
+          "left": "H4",
+          "right": "H8",
+          "distinguishing": [
+            "S04",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9150416078075957,
+          "gain": 0.012200554770767941
+        },
+        {
+          "left": "H4",
+          "right": "H9",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S13"
+          ],
+          "p": 0.9980082672446751,
+          "gain": 0.01774236919546089
+        },
+        {
+          "left": "H4",
+          "right": "H10",
+          "distinguishing": [
+            "S04",
+            "S09",
+            "S10",
+            "S13",
+            "S15"
+          ],
+          "p": 0.998381949150494,
+          "gain": 0.022186265536677643
+        },
+        {
+          "left": "H5",
+          "right": "H6",
+          "distinguishing": [
+            "S11"
+          ],
+          "p": 0.7264366196479574,
+          "gain": 0.004035758998044208
+        },
+        {
+          "left": "H5",
+          "right": "H7",
+          "distinguishing": [
+            "S11",
+            "S13"
+          ],
+          "p": 0.8841280057718096,
+          "gain": 0.009823644508575662
+        },
+        {
+          "left": "H5",
+          "right": "H8",
+          "distinguishing": [
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.8841280057718096,
+          "gain": 0.014735466762863495
+        },
+        {
+          "left": "H5",
+          "right": "H9",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S11",
+            "S13"
+          ],
+          "p": 0.997793192951789,
+          "gain": 0.02217318206559531
+        },
+        {
+          "left": "H5",
+          "right": "H10",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "p": 0.997793192951789,
+          "gain": 0.02771647758199414
+        },
+        {
+          "left": "H6",
+          "right": "H7",
+          "distinguishing": [
+            "S13"
+          ],
+          "p": 0.5764345575819494,
+          "gain": 0.001280965683515443
+        },
+        {
+          "left": "H6",
+          "right": "H8",
+          "distinguishing": [
+            "S13",
+            "S15"
+          ],
+          "p": 0.6559024185882414,
+          "gain": 0.0021863413952941378
+        },
+        {
+          "left": "H6",
+          "right": "H9",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S13"
+          ],
+          "p": 0.9919331050619017,
+          "gain": 0.004408591578052896
+        },
+        {
+          "left": "H6",
+          "right": "H10",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S13",
+            "S15"
+          ],
+          "p": 0.9934465875642359,
+          "gain": 0.005519147708690199
+        },
+        {
+          "left": "H7",
+          "right": "H8",
+          "distinguishing": [
+            "S15"
+          ],
+          "p": 0.18761648861773472,
+          "gain": 0.001250776590784898
+        },
+        {
+          "left": "H7",
+          "right": "H9",
+          "distinguishing": [
+            "S09",
+            "S10"
+          ],
+          "p": 0.9919331050619017,
+          "gain": 0.008817183156105792
+        },
+        {
+          "left": "H7",
+          "right": "H10",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S15"
+          ],
+          "p": 0.9934465875642359,
+          "gain": 0.011038295417380398
+        },
+        {
+          "left": "H8",
+          "right": "H9",
+          "distinguishing": [
+            "S09",
+            "S10",
+            "S15"
+          ],
+          "p": 0.9934465875642359,
+          "gain": 0.013245954500856479
+        },
+        {
+          "left": "H8",
+          "right": "H10",
+          "distinguishing": [
+            "S09",
+            "S10"
+          ],
+          "p": 0.9919331050619017,
+          "gain": 0.01653221841769836
+        },
+        {
+          "left": "H9",
+          "right": "H10",
+          "distinguishing": [
+            "S15"
+          ],
+          "p": 0.18761648861773472,
+          "gain": 0.004169255302616327
+        }
+      ]
+    },
+    "runtimeMs": 879.6223,
+    "strategy": "Exhaustive enumeration with only safe pruning: stop at the station limit and skip partial selections that already exceed budget. No score-bound pruning is used; every feasible combination is scored exactly once."
+  },
+  "meridian": {
+    "versions": [
+      {
+        "version": 1,
+        "phase": "Draft"
+      },
+      {
+        "version": 2,
+        "phase": "Live"
+      },
+      {
+        "version": 3,
+        "phase": "Live"
+      },
+      {
+        "version": 4,
+        "phase": "Live"
+      },
+      {
+        "version": 5,
+        "phase": "Live"
+      },
+      {
+        "version": 6,
+        "phase": "Live"
+      },
+      {
+        "version": 7,
+        "phase": "Live"
+      },
+      {
+        "version": 8,
+        "phase": "Live"
+      },
+      {
+        "version": 9,
+        "phase": "Sealed"
+      }
+    ],
+    "v4": {
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        }
+      ],
+      "ranking": [
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "weight": 22,
+          "p": 0.6014275164352904
+        },
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "weight": 12,
+          "p": 0.32723226847633735
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "weight": 18,
+          "p": 0.05264705639087662
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "weight": 14,
+          "p": 0.007830298263046284
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "weight": 11,
+          "p": 0.006152377206679228
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "weight": 7,
+          "p": 0.0039151491315231445
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "weight": 16,
+          "p": 0.0007953340962470198
+        }
+      ]
+    },
+    "v9": {
+      "phase": "Sealed",
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        },
+        {
+          "station": "Jhelum",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -140,
+          "end": 1340
+        },
+        {
+          "station": "Kaghan",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Gul",
+          "kind": "HIT",
+          "revision": 2,
+          "start": -1325,
+          "end": 1175
+        }
+      ],
+      "ranking": [
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "weight": 22,
+          "p": 0.9982154691919074
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "weight": 14,
+          "p": 0.0015265934230644128
+        },
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "weight": 12,
+          "p": 0.00022677266347928698
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "weight": 18,
+          "p": 0.00002619800962608998
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "weight": 7,
+          "p": 0.0000027064321951604903
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "weight": 16,
+          "p": 0.000002260260575755072
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "weight": 11,
+          "p": 1.9151809732560673e-11
+        }
+      ]
+    },
+    "v4ToV9TopChange": {
+      "v4": {
+        "id": "H4",
+        "centre": 0,
+        "radius": 10,
+        "weight": 22,
+        "p": 0.6014275164352904
+      },
+      "v9": {
+        "id": "H4",
+        "centre": 0,
+        "radius": 10,
+        "weight": 22,
+        "p": 0.9982154691919074
+      }
+    },
+    "leaveOneOut": [
+      {
+        "removedStation": "Bannu",
+        "top": "H4",
+        "topProbability": 0.998107182040838,
+        "ranking": [
+          {
+            "id": "H4",
+            "centre": 0,
+            "radius": 10,
+            "weight": 22,
+            "p": 0.998107182040838
+          },
+          {
+            "id": "H5",
+            "centre": 2,
+            "radius": 8,
+            "weight": 14,
+            "p": 0.0015264278170828117
+          },
+          {
+            "id": "H1",
+            "centre": -7,
+            "radius": 6,
+            "weight": 12,
+            "p": 0.000226748063013329
+          },
+          {
+            "id": "H2",
+            "centre": -5,
+            "radius": 9,
+            "weight": 16,
+            "p": 0.00011074075366993535
+          },
+          {
+            "id": "H3",
+            "centre": -2,
+            "radius": 7,
+            "weight": 18,
+            "p": 0.000026195167646664037
+          },
+          {
+            "id": "H7",
+            "centre": 8,
+            "radius": 6,
+            "weight": 7,
+            "p": 0.00000270613859939783
+          },
+          {
+            "id": "H6",
+            "centre": 6,
+            "radius": 7,
+            "weight": 11,
+            "p": 1.9149732130101313e-11
+          }
+        ]
+      },
+      {
+        "removedStation": "Dadu",
+        "top": "H4",
+        "topProbability": 0.9299032583692253,
+        "ranking": [
+          {
+            "id": "H4",
+            "centre": 0,
+            "radius": 10,
+            "weight": 22,
+            "p": 0.9299032583692253
+          },
+          {
+            "id": "H5",
+            "centre": 2,
+            "radius": 8,
+            "weight": 14,
+            "p": 0.06950998655830747
+          },
+          {
+            "id": "H3",
+            "centre": -2,
+            "radius": 7,
+            "weight": 18,
+            "p": 0.00022810814641685854
+          },
+          {
+            "id": "H1",
+            "centre": -7,
+            "radius": 6,
+            "weight": 12,
+            "p": 0.00021178242207094806
+          },
+          {
+            "id": "H7",
+            "centre": 8,
+            "radius": 6,
+            "weight": 7,
+            "p": 0.0001232312825827226
+          },
+          {
+            "id": "H2",
+            "centre": -5,
+            "radius": 9,
+            "weight": 16,
+            "p": 0.000023632349362258995
+          },
+          {
+            "id": "H6",
+            "centre": 6,
+            "radius": 7,
+            "weight": 11,
+            "p": 8.720344375683767e-10
+          }
+        ]
+      },
+      {
+        "removedStation": "Jhelum",
+        "top": "H4",
+        "topProbability": 0.985917940882026,
+        "ranking": [
+          {
+            "id": "H4",
+            "centre": 0,
+            "radius": 10,
+            "weight": 22,
+            "p": 0.985917940882026
+          },
+          {
+            "id": "H1",
+            "centre": -7,
+            "radius": 6,
+            "weight": 12,
+            "p": 0.010947564650732785
+          },
+          {
+            "id": "H5",
+            "centre": 2,
+            "radius": 8,
+            "weight": 14,
+            "p": 0.0017579840124076652
+          },
+          {
+            "id": "H3",
+            "centre": -2,
+            "radius": 7,
+            "weight": 18,
+            "p": 0.0012647221217134768
+          },
+          {
+            "id": "H2",
+            "centre": -5,
+            "radius": 9,
+            "weight": 16,
+            "p": 0.00010911521874346755
+          },
+          {
+            "id": "H7",
+            "centre": 8,
+            "radius": 6,
+            "weight": 7,
+            "p": 0.00000267309026892717
+          },
+          {
+            "id": "H6",
+            "centre": 6,
+            "radius": 7,
+            "weight": 11,
+            "p": 2.4107576942693426e-11
+          }
+        ]
+      },
+      {
+        "removedStation": "Kaghan",
+        "top": "H4",
+        "topProbability": 0.9980858081992675,
+        "ranking": [
+          {
+            "id": "H4",
+            "centre": 0,
+            "radius": 10,
+            "weight": 22,
+            "p": 0.9980858081992675
+          },
+          {
+            "id": "H5",
+            "centre": 2,
+            "radius": 8,
+            "weight": 14,
+            "p": 0.0015263951295849977
+          },
+          {
+            "id": "H1",
+            "centre": -7,
+            "radius": 6,
+            "weight": 12,
+            "p": 0.000226743207345258
+          },
+          {
+            "id": "H7",
+            "centre": 8,
+            "radius": 6,
+            "weight": 7,
+            "p": 0.00013259795180741083
+          },
+          {
+            "id": "H3",
+            "centre": -2,
+            "radius": 7,
+            "weight": 18,
+            "p": 0.00002619460669351866
+          },
+          {
+            "id": "H2",
+            "centre": -5,
+            "radius": 9,
+            "weight": 16,
+            "p": 0.000002259966984202023
+          },
+          {
+            "id": "H6",
+            "centre": 6,
+            "radius": 7,
+            "weight": 11,
+            "p": 9.383167804771813e-10
+          }
+        ]
+      },
+      {
+        "removedStation": "Gul",
+        "top": "H4",
+        "topProbability": 0.9761688357786957,
+        "ranking": [
+          {
+            "id": "H4",
+            "centre": 0,
+            "radius": 10,
+            "weight": 22,
+            "p": 0.9761688357786957
+          },
+          {
+            "id": "H5",
+            "centre": 2,
+            "radius": 8,
+            "weight": 14,
+            "p": 0.010900461601250256
+          },
+          {
+            "id": "H1",
+            "centre": -7,
+            "radius": 6,
+            "weight": 12,
+            "p": 0.010866443440950231
+          },
+          {
+            "id": "H3",
+            "centre": -2,
+            "radius": 7,
+            "weight": 18,
+            "p": 0.00174825747860299
+          },
+          {
+            "id": "H6",
+            "centre": 6,
+            "radius": 7,
+            "weight": 11,
+            "p": 0.00015990470773184106
+          },
+          {
+            "id": "H7",
+            "centre": 8,
+            "radius": 6,
+            "weight": 7,
+            "p": 0.00012968623256552465
+          },
+          {
+            "id": "H2",
+            "centre": -5,
+            "radius": 9,
+            "weight": 16,
+            "p": 0.000026410760203352206
+          }
+        ]
+      }
+    ],
+    "allCloud": {
+      "ranking": [
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "weight": 22,
+          "p": 0.22000000000000003
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "weight": 18,
+          "p": 0.17999999999999997
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "weight": 16,
+          "p": 0.15999999999999998
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "weight": 14,
+          "p": 0.13999999999999996
+        },
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "weight": 12,
+          "p": 0.12000000000000001
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "weight": 11,
+          "p": 0.11
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "weight": 7,
+          "p": 0.06999999999999999
+        }
+      ],
+      "interpretation": "CLOUD contributes likelihood 1; the distribution therefore returns to the catalogue priors."
+    },
+    "identicalPredictionDisks": {
+      "signaturesEqual": true,
+      "posterior": [
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "weight": 16,
+          "p": 0.6956521739130435
+        },
+        {
+          "id": "H2-copy",
+          "centre": -5,
+          "radius": 9,
+          "weight": 7,
+          "p": 0.30434782608695643
+        }
+      ],
+      "priorOdds": 2.2857142857142856,
+      "posteriorOdds": 2.2857142857142865
+    }
+  },
+  "tolerances": {
+    "posteriorSumAbsolute": 0.000001,
+    "scoreAbsolute": 1e-9
+  }
+}

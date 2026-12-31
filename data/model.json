@@ -1,0 +1,29 @@
+{
+  "version": "logit-1",
+  "features": [
+    "bias",
+    "cloud",
+    "humidity",
+    "wind"
+  ],
+  "divisors": [
+    1,
+    100,
+    100,
+    25
+  ],
+  "split": {
+    "fit": "nights 1-90",
+    "test": "nights 91-120"
+  },
+  "seed": 301,
+  "trainingCommand": "npm run train",
+  "w": [
+    3.7757932869047997,
+    -4.964194317185545,
+    -1.094319085436536,
+    -1.3870922932963592
+  ],
+  "brier": 0.17554924038273875,
+  "trainingRows": 1080
+}

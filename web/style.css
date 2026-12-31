@@ -1,0 +1,137 @@
+body {
+  background: #111111;
+  color: #f2f0eb;
+  font: 16px/1.55 system-ui;
+}
+h1 {
+  font-size: 5rem;
+  letter-spacing: -0.06em;
+}
+h2 {
+  font-size: 1.65rem;
+}
+h3 {
+  font-size: 1.15rem;
+}
+header,
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 12px 0;
+  border-bottom: 1px solid #555555;
+  margin-bottom: 1rem;
+}
+nav {
+  justify-content: start;
+  gap: 1.5rem;
+}
+a,
+small {
+  color: #d5a448;
+  text-decoration: none;
+}
+a.active {
+  color: #f0c46e;
+}
+button,
+input,
+select {
+  border: 1px solid #666666;
+  padding: 0.44em 0.72em;
+  border-radius: 0.45em;
+  background: #242424;
+  color: inherit;
+  margin: 0.2rem;
+  max-width: 100%;
+}
+button:hover,
+button[aria-pressed="true"],
+.auth button {
+  color: #111111;
+  background: #d5a448;
+}
+button:disabled {
+  opacity: 0.5;
+}
+label {
+  margin: 0.5rem 0;
+  display: block;
+}
+.auth {
+  max-width: 480px;
+  margin: 10vh auto;
+}
+.auth input,
+.auth select,
+.auth button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+}
+svg {
+  width: 100%;
+  margin: 1rem 0;
+}
+text {
+  fill: #f2f0eb;
+  font: 13px system-ui;
+}
+table {
+  width: 100%;
+  color: #f2f0eb;
+  font-size: 0.9rem;
+}
+thead {
+  background: #292929;
+}
+tbody tr:nth-child(even) {
+  background: #191919;
+}
+tbody tr:hover {
+  background: #303030;
+}
+td,
+th,
+details {
+  border-bottom: 1px solid #555555;
+  padding: 0.58rem 0.25rem;
+}
+.panel {
+  background: #202020;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+progress {
+  width: 100%;
+  accent-color: #d5a448;
+}
+[role="alert"] {
+  color: #f0c46e;
+}
+input[type="checkbox"] {
+  accent-color: #d5a448;
+}
+:focus-visible {
+  outline: 3px solid #d5a448;
+  outline-offset: 2px;
+}
+@media (max-width: 575.98px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+  header form {
+    width: 100%;
+  }
+  header form input {
+    width: min(65%, 18rem);
+  }
+  nav {
+    gap: 0.8rem;
+  }
+  table {
+    font-size: 0.82rem;
+  }
+}

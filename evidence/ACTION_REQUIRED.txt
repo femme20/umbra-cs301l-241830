@@ -1,0 +1,11 @@
+[ACTION REQUIRED BY STUDENT]
+
+1. Confirm or replace the student name on the report cover page.
+2. Run Docker Desktop/Engine, then run the documented Compose profile to capture PostgreSQL migration/upgrade, Redis cache cold/warm/invalidation/fallback, two-replica traffic, Prometheus/Grafana, alert, and replica-loss evidence. The local Docker client returned: “open //./pipe/docker_engine: The system cannot find the file specified.” These services were not tested.
+3. Obtain a real peer usability test and record the person's task, difficulty, resulting design change, and follow-up check. No peer feedback is claimed here.
+4. Run the 1,000-operation / 20-client healthy and replica-loss load test, record real machine specs, raw counts and p50/p95. No throughput/latency claim is made here.
+5. Run three separate browser sessions for the requested director, observer, and analyst journeys at 390px and 1366px; collect screenshots and interaction evidence. The API rehearsal succeeded, but three full browser sessions were not independently completed.
+6. Configure a private Git remote, visible Agile board, reviewed pull request, CI runner, registry credentials, immutable image digest, deployment and rollback evidence. The supplied workspace had no .git metadata or configured repository URL; no commit, PR, runner, registry digest, or deployment is claimed.
+7. Enter the actual full student name before submission if it becomes available.
+
+Verified local evidence and its boundaries are summarized in the report. No credentials, bearer tokens, or passwords are included in this package.

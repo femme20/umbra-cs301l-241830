@@ -1,0 +1,10 @@
+LOCAL BROWSER VISUAL CHECK
+Date: 2026-12-31
+Browser page: http://127.0.0.1:3000/
+Role/session: Director session in one browser only.
+
+Captured actual screenshots:
+- console_desktop.png: viewport 1366 x 900 pixels.
+- console_mobile.png: viewport 390 x 844 pixels.
+
+The planning page loaded and displayed candidate controls, the shadow geometry, time slider, station selection table, weather forecast percentages, and model metadata. These screenshots document one director session at two widths. They do not prove separate observer/analyst journeys, keyboard-only usability, peer usability, or a full responsive accessibility audit. No human peer feedback is claimed.

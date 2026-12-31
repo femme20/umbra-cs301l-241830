@@ -1,0 +1,611 @@
+{
+  "method": "Independent exhaustive combination enumeration; shared-uniform threshold per zone",
+  "modelVersion": "logit-1",
+  "forecastProbabilities": {
+    "A": 0.9227396265679835,
+    "B": 0.2051453300903152,
+    "C": 0.7706900675119271
+  },
+  "sameZone": {
+    "stationBZone": "W",
+    "feasiblePlanCount": 6,
+    "plans": [
+      {
+        "sites": [
+          "A"
+        ],
+        "cost": 2,
+        "score": 0.14852004937568591,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.14704955383731277
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.0014704955383731276
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [],
+            "zoneForecastMaxima": {},
+            "probabilityDistinguished": 0,
+            "contribution": 0
+          }
+        ]
+      },
+      {
+        "sites": [
+          "B"
+        ],
+        "cost": 2,
+        "score": 0.03277408351608815,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.03269235263450189
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [],
+            "zoneForecastMaxima": {},
+            "probabilityDistinguished": 0,
+            "contribution": 0
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.00008173088158625473
+          }
+        ]
+      },
+      {
+        "sites": [
+          "C"
+        ],
+        "cost": 2,
+        "score": 0.00153523306184423,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [],
+            "zoneForecastMaxima": {},
+            "probabilityDistinguished": 0,
+            "contribution": 0
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.001228186449475384
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.000307046612368846
+          }
+        ]
+      },
+      {
+        "sites": [
+          "A",
+          "B"
+        ],
+        "cost": 4,
+        "score": 0.14860178025727216,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "A",
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.14704955383731277
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.0014704955383731276
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.00008173088158625473
+          }
+        ]
+      },
+      {
+        "sites": [
+          "A",
+          "C"
+        ],
+        "cost": 4,
+        "score": 0.14892198613178537,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.14704955383731277
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "A",
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271,
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.982283428984301,
+            "contribution": 0.0015653856821037384
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.000307046612368846
+          }
+        ]
+      },
+      {
+        "sites": [
+          "B",
+          "C"
+        ],
+        "cost": 4,
+        "score": 0.034246327399284855,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.03269235263450189
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.001228186449475384
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "B",
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271,
+              "W": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.8177319293051808,
+            "contribution": 0.00032578831530758075
+          }
+        ]
+      }
+    ],
+    "optimum": {
+      "sites": [
+        "A",
+        "C"
+      ],
+      "cost": 4,
+      "score": 0.14892198613178537,
+      "pairs": [
+        {
+          "pair": "H1/H2",
+          "distinguishingStations": [
+            "A"
+          ],
+          "zoneForecastMaxima": {
+            "W": 0.9227396265679835
+          },
+          "probabilityDistinguished": 0.9227396265679835,
+          "contribution": 0.14704955383731277
+        },
+        {
+          "pair": "H1/H3",
+          "distinguishingStations": [
+            "A",
+            "C"
+          ],
+          "zoneForecastMaxima": {
+            "N": 0.7706900675119271,
+            "W": 0.9227396265679835
+          },
+          "probabilityDistinguished": 0.982283428984301,
+          "contribution": 0.0015653856821037384
+        },
+        {
+          "pair": "H2/H3",
+          "distinguishingStations": [
+            "C"
+          ],
+          "zoneForecastMaxima": {
+            "N": 0.7706900675119271
+          },
+          "probabilityDistinguished": 0.7706900675119271,
+          "contribution": 0.000307046612368846
+        }
+      ]
+    }
+  },
+  "differentZone": {
+    "stationBZone": "E",
+    "feasiblePlanCount": 6,
+    "plans": [
+      {
+        "sites": [
+          "A"
+        ],
+        "cost": 2,
+        "score": 0.14852004937568591,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.14704955383731277
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.0014704955383731276
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [],
+            "zoneForecastMaxima": {},
+            "probabilityDistinguished": 0,
+            "contribution": 0
+          }
+        ]
+      },
+      {
+        "sites": [
+          "B"
+        ],
+        "cost": 2,
+        "score": 0.03277408351608815,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "E": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.03269235263450189
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [],
+            "zoneForecastMaxima": {},
+            "probabilityDistinguished": 0,
+            "contribution": 0
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "E": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.00008173088158625473
+          }
+        ]
+      },
+      {
+        "sites": [
+          "C"
+        ],
+        "cost": 2,
+        "score": 0.00153523306184423,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [],
+            "zoneForecastMaxima": {},
+            "probabilityDistinguished": 0,
+            "contribution": 0
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.001228186449475384
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.000307046612368846
+          }
+        ]
+      },
+      {
+        "sites": [
+          "A",
+          "B"
+        ],
+        "cost": 4,
+        "score": 0.15112760363018493,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "A",
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "E": 0.2051453300903152,
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9385892313785955,
+            "contribution": 0.14957537721022554
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.0014704955383731276
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "E": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.00008173088158625473
+          }
+        ]
+      },
+      {
+        "sites": [
+          "A",
+          "C"
+        ],
+        "cost": 4,
+        "score": 0.14892198613178537,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "A"
+            ],
+            "zoneForecastMaxima": {
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.9227396265679835,
+            "contribution": 0.14704955383731277
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "A",
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271,
+              "W": 0.9227396265679835
+            },
+            "probabilityDistinguished": 0.982283428984301,
+            "contribution": 0.0015653856821037384
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.000307046612368846
+          }
+        ]
+      },
+      {
+        "sites": [
+          "B",
+          "C"
+        ],
+        "cost": 4,
+        "score": 0.034246327399284855,
+        "pairs": [
+          {
+            "pair": "H1/H2",
+            "distinguishingStations": [
+              "B"
+            ],
+            "zoneForecastMaxima": {
+              "E": 0.2051453300903152
+            },
+            "probabilityDistinguished": 0.20514533009031521,
+            "contribution": 0.03269235263450189
+          },
+          {
+            "pair": "H1/H3",
+            "distinguishingStations": [
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.7706900675119271,
+            "contribution": 0.001228186449475384
+          },
+          {
+            "pair": "H2/H3",
+            "distinguishingStations": [
+              "B",
+              "C"
+            ],
+            "zoneForecastMaxima": {
+              "E": 0.2051453300903152,
+              "N": 0.7706900675119271
+            },
+            "probabilityDistinguished": 0.8177319293051808,
+            "contribution": 0.00032578831530758075
+          }
+        ]
+      }
+    ],
+    "optimum": {
+      "sites": [
+        "A",
+        "B"
+      ],
+      "cost": 4,
+      "score": 0.15112760363018493,
+      "pairs": [
+        {
+          "pair": "H1/H2",
+          "distinguishingStations": [
+            "A",
+            "B"
+          ],
+          "zoneForecastMaxima": {
+            "E": 0.2051453300903152,
+            "W": 0.9227396265679835
+          },
+          "probabilityDistinguished": 0.9385892313785955,
+          "contribution": 0.14957537721022554
+        },
+        {
+          "pair": "H1/H3",
+          "distinguishingStations": [
+            "A"
+          ],
+          "zoneForecastMaxima": {
+            "W": 0.9227396265679835
+          },
+          "probabilityDistinguished": 0.9227396265679835,
+          "contribution": 0.0014704955383731276
+        },
+        {
+          "pair": "H2/H3",
+          "distinguishingStations": [
+            "B"
+          ],
+          "zoneForecastMaxima": {
+            "E": 0.2051453300903152
+          },
+          "probabilityDistinguished": 0.20514533009031521,
+          "contribution": 0.00008173088158625473
+        }
+      ]
+    }
+  },
+  "decisionChanged": true,
+  "optimumScoreDelta": 0.0022056174983995647,
+  "assumptionLimit": "The calculation compares only the stated within-zone shared-threshold assumption. It cannot establish real-site weather correlation, local cloud evolution, calibration error, or the causal effect of moving an instrument in an actual observing campaign."
+}

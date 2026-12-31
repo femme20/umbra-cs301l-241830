@@ -1,0 +1,5 @@
+MERIDIAN — SIMULATION PRESS STATEMENT
+
+The Meridian field record strongly favors candidate H4 within the supplied H1–H7 model family. In the independent replay, H4 has posterior probability 0.9982154692 after the campaign is sealed. This probability describes relative support among the seven modeled candidates, given the supplied synthetic observations and likelihood rules.
+
+This result is not a direct physical measurement of an asteroid's diameter. The candidates are fictional disks in a closed simulation, and the result does not establish a real asteroid's physical size, shape, or orbit. No diameter measurement was made.

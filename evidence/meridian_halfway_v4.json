@@ -1,0 +1,1803 @@
+{
+  "campaign": "meridian-rehearsal",
+  "opening": {
+    "phase": "Draft",
+    "version": 0,
+    "sites": [],
+    "reports": [],
+    "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+    "modelVersion": "logit-1",
+    "catalogue": {
+      "speed": 8,
+      "budget": 14,
+      "limit": 5,
+      "stations": [
+        {
+          "id": "Astore",
+          "x": -11,
+          "y": -17,
+          "zone": "W",
+          "cost": 2,
+          "clock": 40,
+          "cloud": 0,
+          "humidity": 65,
+          "wind": 9
+        },
+        {
+          "id": "Bannu",
+          "x": 6,
+          "y": -13,
+          "zone": "W",
+          "cost": 3,
+          "clock": -80,
+          "cloud": 4,
+          "humidity": 47,
+          "wind": 19
+        },
+        {
+          "id": "Chitral",
+          "x": 0,
+          "y": -10,
+          "zone": "C",
+          "cost": 4,
+          "clock": 160,
+          "cloud": 14,
+          "humidity": 45,
+          "wind": 10
+        },
+        {
+          "id": "Dadu",
+          "x": -6,
+          "y": -8,
+          "zone": "C",
+          "cost": 2,
+          "clock": 0,
+          "cloud": 30,
+          "humidity": 52,
+          "wind": 7
+        },
+        {
+          "id": "Eagle",
+          "x": 11,
+          "y": -5,
+          "zone": "W",
+          "cost": 5,
+          "clock": -30,
+          "cloud": 10,
+          "humidity": 50,
+          "wind": 2
+        },
+        {
+          "id": "Fateh",
+          "x": 5,
+          "y": -2,
+          "zone": "E",
+          "cost": 3,
+          "clock": 110,
+          "cloud": 38,
+          "humidity": 21,
+          "wind": 6
+        },
+        {
+          "id": "Gul",
+          "x": -1,
+          "y": 0,
+          "zone": "C",
+          "cost": 2,
+          "clock": 50,
+          "cloud": 35,
+          "humidity": 29,
+          "wind": 14
+        },
+        {
+          "id": "Haro",
+          "x": -7,
+          "y": 2,
+          "zone": "E",
+          "cost": 5,
+          "clock": -60,
+          "cloud": 63,
+          "humidity": 41,
+          "wind": 1
+        },
+        {
+          "id": "Indus",
+          "x": 10,
+          "y": 5,
+          "zone": "N",
+          "cost": 4,
+          "clock": 90,
+          "cloud": 61,
+          "humidity": 66,
+          "wind": 14
+        },
+        {
+          "id": "Jhelum",
+          "x": 4,
+          "y": 8,
+          "zone": "E",
+          "cost": 2,
+          "clock": 100,
+          "cloud": 73,
+          "humidity": 36,
+          "wind": 1
+        },
+        {
+          "id": "Kaghan",
+          "x": -2,
+          "y": 11,
+          "zone": "N",
+          "cost": 3,
+          "clock": -10,
+          "cloud": 0,
+          "humidity": 52,
+          "wind": 21
+        },
+        {
+          "id": "Loralai",
+          "x": -8,
+          "y": 15,
+          "zone": "N",
+          "cost": 2,
+          "clock": -70,
+          "cloud": 25,
+          "humidity": 62,
+          "wind": 17
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "weight": 12
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "weight": 16
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "weight": 18
+        },
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "weight": 22
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "weight": 14
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "weight": 11
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "weight": 7
+        }
+      ]
+    },
+    "modelInfo": {
+      "version": "logit-1",
+      "features": [
+        "bias",
+        "cloud",
+        "humidity",
+        "wind"
+      ],
+      "divisors": [
+        1,
+        100,
+        100,
+        25
+      ],
+      "split": {
+        "fit": "nights 1-90",
+        "test": "nights 91-120"
+      },
+      "seed": 301,
+      "brier": 0.17554924038273875,
+      "trainingRows": 1080
+    },
+    "forecasts": {
+      "Astore": 0.9285835851582367,
+      "Bannu": 0.8817080635951409,
+      "Chitral": 0.8842723560459139,
+      "Dadu": 0.790692259030846,
+      "Eagle": 0.932216540924585,
+      "Fateh": 0.7902926426257858,
+      "Gul": 0.7199474697113182,
+      "Haro": 0.5359867543657901,
+      "Indus": 0.320519040786274,
+      "Jhelum": 0.4261669994772668,
+      "Kaghan": 0.8850950561636147,
+      "Loralai": 0.7136226787596958
+    }
+  },
+  "events": [
+    {
+      "seq": 9,
+      "campaign": "meridian-rehearsal",
+      "version": 1,
+      "actor": "director",
+      "key": "bcc1b243-09fb-4f57-b06c-decc6063340c",
+      "command": {
+        "key": "bcc1b243-09fb-4f57-b06c-decc6063340c",
+        "version": 0,
+        "action": "plan",
+        "sites": [
+          "Bannu",
+          "Dadu",
+          "Gul",
+          "Jhelum",
+          "Kaghan"
+        ]
+      },
+      "snapshot": {
+        "phase": "Draft",
+        "version": 1,
+        "sites": [
+          "Bannu",
+          "Dadu",
+          "Gul",
+          "Jhelum",
+          "Kaghan"
+        ],
+        "reports": [],
+        "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+        "modelVersion": "logit-1",
+        "catalogue": {
+          "speed": 8,
+          "budget": 14,
+          "limit": 5,
+          "stations": [
+            {
+              "id": "Astore",
+              "x": -11,
+              "y": -17,
+              "zone": "W",
+              "cost": 2,
+              "clock": 40,
+              "cloud": 0,
+              "humidity": 65,
+              "wind": 9
+            },
+            {
+              "id": "Bannu",
+              "x": 6,
+              "y": -13,
+              "zone": "W",
+              "cost": 3,
+              "clock": -80,
+              "cloud": 4,
+              "humidity": 47,
+              "wind": 19
+            },
+            {
+              "id": "Chitral",
+              "x": 0,
+              "y": -10,
+              "zone": "C",
+              "cost": 4,
+              "clock": 160,
+              "cloud": 14,
+              "humidity": 45,
+              "wind": 10
+            },
+            {
+              "id": "Dadu",
+              "x": -6,
+              "y": -8,
+              "zone": "C",
+              "cost": 2,
+              "clock": 0,
+              "cloud": 30,
+              "humidity": 52,
+              "wind": 7
+            },
+            {
+              "id": "Eagle",
+              "x": 11,
+              "y": -5,
+              "zone": "W",
+              "cost": 5,
+              "clock": -30,
+              "cloud": 10,
+              "humidity": 50,
+              "wind": 2
+            },
+            {
+              "id": "Fateh",
+              "x": 5,
+              "y": -2,
+              "zone": "E",
+              "cost": 3,
+              "clock": 110,
+              "cloud": 38,
+              "humidity": 21,
+              "wind": 6
+            },
+            {
+              "id": "Gul",
+              "x": -1,
+              "y": 0,
+              "zone": "C",
+              "cost": 2,
+              "clock": 50,
+              "cloud": 35,
+              "humidity": 29,
+              "wind": 14
+            },
+            {
+              "id": "Haro",
+              "x": -7,
+              "y": 2,
+              "zone": "E",
+              "cost": 5,
+              "clock": -60,
+              "cloud": 63,
+              "humidity": 41,
+              "wind": 1
+            },
+            {
+              "id": "Indus",
+              "x": 10,
+              "y": 5,
+              "zone": "N",
+              "cost": 4,
+              "clock": 90,
+              "cloud": 61,
+              "humidity": 66,
+              "wind": 14
+            },
+            {
+              "id": "Jhelum",
+              "x": 4,
+              "y": 8,
+              "zone": "E",
+              "cost": 2,
+              "clock": 100,
+              "cloud": 73,
+              "humidity": 36,
+              "wind": 1
+            },
+            {
+              "id": "Kaghan",
+              "x": -2,
+              "y": 11,
+              "zone": "N",
+              "cost": 3,
+              "clock": -10,
+              "cloud": 0,
+              "humidity": 52,
+              "wind": 21
+            },
+            {
+              "id": "Loralai",
+              "x": -8,
+              "y": 15,
+              "zone": "N",
+              "cost": 2,
+              "clock": -70,
+              "cloud": 25,
+              "humidity": 62,
+              "wind": 17
+            }
+          ],
+          "hypotheses": [
+            {
+              "id": "H1",
+              "centre": -7,
+              "radius": 6,
+              "weight": 12
+            },
+            {
+              "id": "H2",
+              "centre": -5,
+              "radius": 9,
+              "weight": 16
+            },
+            {
+              "id": "H3",
+              "centre": -2,
+              "radius": 7,
+              "weight": 18
+            },
+            {
+              "id": "H4",
+              "centre": 0,
+              "radius": 10,
+              "weight": 22
+            },
+            {
+              "id": "H5",
+              "centre": 2,
+              "radius": 8,
+              "weight": 14
+            },
+            {
+              "id": "H6",
+              "centre": 6,
+              "radius": 7,
+              "weight": 11
+            },
+            {
+              "id": "H7",
+              "centre": 8,
+              "radius": 6,
+              "weight": 7
+            }
+          ]
+        },
+        "modelInfo": {
+          "version": "logit-1",
+          "features": [
+            "bias",
+            "cloud",
+            "humidity",
+            "wind"
+          ],
+          "divisors": [
+            1,
+            100,
+            100,
+            25
+          ],
+          "split": {
+            "fit": "nights 1-90",
+            "test": "nights 91-120"
+          },
+          "seed": 301,
+          "brier": 0.17554924038273875,
+          "trainingRows": 1080
+        },
+        "forecasts": {
+          "Astore": 0.9285835851582367,
+          "Bannu": 0.8817080635951409,
+          "Chitral": 0.8842723560459139,
+          "Dadu": 0.790692259030846,
+          "Eagle": 0.932216540924585,
+          "Fateh": 0.7902926426257858,
+          "Gul": 0.7199474697113182,
+          "Haro": 0.5359867543657901,
+          "Indus": 0.320519040786274,
+          "Jhelum": 0.4261669994772668,
+          "Kaghan": 0.8850950561636147,
+          "Loralai": 0.7136226787596958
+        }
+      },
+      "at": "2026-12-31T08:58:15.509Z",
+      "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+      "modelVersion": "logit-1"
+    },
+    {
+      "seq": 10,
+      "campaign": "meridian-rehearsal",
+      "version": 2,
+      "actor": "director",
+      "key": "dfb88923-ddcd-440e-9439-c41734625827",
+      "command": {
+        "key": "dfb88923-ddcd-440e-9439-c41734625827",
+        "version": 1,
+        "action": "lock"
+      },
+      "snapshot": {
+        "phase": "Live",
+        "version": 2,
+        "sites": [
+          "Bannu",
+          "Dadu",
+          "Gul",
+          "Jhelum",
+          "Kaghan"
+        ],
+        "reports": [],
+        "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+        "modelVersion": "logit-1",
+        "catalogue": {
+          "speed": 8,
+          "budget": 14,
+          "limit": 5,
+          "stations": [
+            {
+              "id": "Astore",
+              "x": -11,
+              "y": -17,
+              "zone": "W",
+              "cost": 2,
+              "clock": 40,
+              "cloud": 0,
+              "humidity": 65,
+              "wind": 9
+            },
+            {
+              "id": "Bannu",
+              "x": 6,
+              "y": -13,
+              "zone": "W",
+              "cost": 3,
+              "clock": -80,
+              "cloud": 4,
+              "humidity": 47,
+              "wind": 19
+            },
+            {
+              "id": "Chitral",
+              "x": 0,
+              "y": -10,
+              "zone": "C",
+              "cost": 4,
+              "clock": 160,
+              "cloud": 14,
+              "humidity": 45,
+              "wind": 10
+            },
+            {
+              "id": "Dadu",
+              "x": -6,
+              "y": -8,
+              "zone": "C",
+              "cost": 2,
+              "clock": 0,
+              "cloud": 30,
+              "humidity": 52,
+              "wind": 7
+            },
+            {
+              "id": "Eagle",
+              "x": 11,
+              "y": -5,
+              "zone": "W",
+              "cost": 5,
+              "clock": -30,
+              "cloud": 10,
+              "humidity": 50,
+              "wind": 2
+            },
+            {
+              "id": "Fateh",
+              "x": 5,
+              "y": -2,
+              "zone": "E",
+              "cost": 3,
+              "clock": 110,
+              "cloud": 38,
+              "humidity": 21,
+              "wind": 6
+            },
+            {
+              "id": "Gul",
+              "x": -1,
+              "y": 0,
+              "zone": "C",
+              "cost": 2,
+              "clock": 50,
+              "cloud": 35,
+              "humidity": 29,
+              "wind": 14
+            },
+            {
+              "id": "Haro",
+              "x": -7,
+              "y": 2,
+              "zone": "E",
+              "cost": 5,
+              "clock": -60,
+              "cloud": 63,
+              "humidity": 41,
+              "wind": 1
+            },
+            {
+              "id": "Indus",
+              "x": 10,
+              "y": 5,
+              "zone": "N",
+              "cost": 4,
+              "clock": 90,
+              "cloud": 61,
+              "humidity": 66,
+              "wind": 14
+            },
+            {
+              "id": "Jhelum",
+              "x": 4,
+              "y": 8,
+              "zone": "E",
+              "cost": 2,
+              "clock": 100,
+              "cloud": 73,
+              "humidity": 36,
+              "wind": 1
+            },
+            {
+              "id": "Kaghan",
+              "x": -2,
+              "y": 11,
+              "zone": "N",
+              "cost": 3,
+              "clock": -10,
+              "cloud": 0,
+              "humidity": 52,
+              "wind": 21
+            },
+            {
+              "id": "Loralai",
+              "x": -8,
+              "y": 15,
+              "zone": "N",
+              "cost": 2,
+              "clock": -70,
+              "cloud": 25,
+              "humidity": 62,
+              "wind": 17
+            }
+          ],
+          "hypotheses": [
+            {
+              "id": "H1",
+              "centre": -7,
+              "radius": 6,
+              "weight": 12
+            },
+            {
+              "id": "H2",
+              "centre": -5,
+              "radius": 9,
+              "weight": 16
+            },
+            {
+              "id": "H3",
+              "centre": -2,
+              "radius": 7,
+              "weight": 18
+            },
+            {
+              "id": "H4",
+              "centre": 0,
+              "radius": 10,
+              "weight": 22
+            },
+            {
+              "id": "H5",
+              "centre": 2,
+              "radius": 8,
+              "weight": 14
+            },
+            {
+              "id": "H6",
+              "centre": 6,
+              "radius": 7,
+              "weight": 11
+            },
+            {
+              "id": "H7",
+              "centre": 8,
+              "radius": 6,
+              "weight": 7
+            }
+          ]
+        },
+        "modelInfo": {
+          "version": "logit-1",
+          "features": [
+            "bias",
+            "cloud",
+            "humidity",
+            "wind"
+          ],
+          "divisors": [
+            1,
+            100,
+            100,
+            25
+          ],
+          "split": {
+            "fit": "nights 1-90",
+            "test": "nights 91-120"
+          },
+          "seed": 301,
+          "brier": 0.17554924038273875,
+          "trainingRows": 1080
+        },
+        "forecasts": {
+          "Astore": 0.9285835851582367,
+          "Bannu": 0.8817080635951409,
+          "Chitral": 0.8842723560459139,
+          "Dadu": 0.790692259030846,
+          "Eagle": 0.932216540924585,
+          "Fateh": 0.7902926426257858,
+          "Gul": 0.7199474697113182,
+          "Haro": 0.5359867543657901,
+          "Indus": 0.320519040786274,
+          "Jhelum": 0.4261669994772668,
+          "Kaghan": 0.8850950561636147,
+          "Loralai": 0.7136226787596958
+        }
+      },
+      "at": "2026-12-31T08:58:15.520Z",
+      "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+      "modelVersion": "logit-1"
+    },
+    {
+      "seq": 11,
+      "campaign": "meridian-rehearsal",
+      "version": 3,
+      "actor": "observer",
+      "key": "2b804413-1be4-4f06-87e0-4f6c5e299e7f",
+      "command": {
+        "key": "2b804413-1be4-4f06-87e0-4f6c5e299e7f",
+        "version": 2,
+        "action": "report",
+        "station": "Bannu",
+        "kind": "MISS",
+        "revision": 1
+      },
+      "snapshot": {
+        "phase": "Live",
+        "version": 3,
+        "sites": [
+          "Bannu",
+          "Dadu",
+          "Gul",
+          "Jhelum",
+          "Kaghan"
+        ],
+        "reports": [
+          {
+            "station": "Bannu",
+            "kind": "MISS",
+            "revision": 1
+          }
+        ],
+        "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+        "modelVersion": "logit-1",
+        "catalogue": {
+          "speed": 8,
+          "budget": 14,
+          "limit": 5,
+          "stations": [
+            {
+              "id": "Astore",
+              "x": -11,
+              "y": -17,
+              "zone": "W",
+              "cost": 2,
+              "clock": 40,
+              "cloud": 0,
+              "humidity": 65,
+              "wind": 9
+            },
+            {
+              "id": "Bannu",
+              "x": 6,
+              "y": -13,
+              "zone": "W",
+              "cost": 3,
+              "clock": -80,
+              "cloud": 4,
+              "humidity": 47,
+              "wind": 19
+            },
+            {
+              "id": "Chitral",
+              "x": 0,
+              "y": -10,
+              "zone": "C",
+              "cost": 4,
+              "clock": 160,
+              "cloud": 14,
+              "humidity": 45,
+              "wind": 10
+            },
+            {
+              "id": "Dadu",
+              "x": -6,
+              "y": -8,
+              "zone": "C",
+              "cost": 2,
+              "clock": 0,
+              "cloud": 30,
+              "humidity": 52,
+              "wind": 7
+            },
+            {
+              "id": "Eagle",
+              "x": 11,
+              "y": -5,
+              "zone": "W",
+              "cost": 5,
+              "clock": -30,
+              "cloud": 10,
+              "humidity": 50,
+              "wind": 2
+            },
+            {
+              "id": "Fateh",
+              "x": 5,
+              "y": -2,
+              "zone": "E",
+              "cost": 3,
+              "clock": 110,
+              "cloud": 38,
+              "humidity": 21,
+              "wind": 6
+            },
+            {
+              "id": "Gul",
+              "x": -1,
+              "y": 0,
+              "zone": "C",
+              "cost": 2,
+              "clock": 50,
+              "cloud": 35,
+              "humidity": 29,
+              "wind": 14
+            },
+            {
+              "id": "Haro",
+              "x": -7,
+              "y": 2,
+              "zone": "E",
+              "cost": 5,
+              "clock": -60,
+              "cloud": 63,
+              "humidity": 41,
+              "wind": 1
+            },
+            {
+              "id": "Indus",
+              "x": 10,
+              "y": 5,
+              "zone": "N",
+              "cost": 4,
+              "clock": 90,
+              "cloud": 61,
+              "humidity": 66,
+              "wind": 14
+            },
+            {
+              "id": "Jhelum",
+              "x": 4,
+              "y": 8,
+              "zone": "E",
+              "cost": 2,
+              "clock": 100,
+              "cloud": 73,
+              "humidity": 36,
+              "wind": 1
+            },
+            {
+              "id": "Kaghan",
+              "x": -2,
+              "y": 11,
+              "zone": "N",
+              "cost": 3,
+              "clock": -10,
+              "cloud": 0,
+              "humidity": 52,
+              "wind": 21
+            },
+            {
+              "id": "Loralai",
+              "x": -8,
+              "y": 15,
+              "zone": "N",
+              "cost": 2,
+              "clock": -70,
+              "cloud": 25,
+              "humidity": 62,
+              "wind": 17
+            }
+          ],
+          "hypotheses": [
+            {
+              "id": "H1",
+              "centre": -7,
+              "radius": 6,
+              "weight": 12
+            },
+            {
+              "id": "H2",
+              "centre": -5,
+              "radius": 9,
+              "weight": 16
+            },
+            {
+              "id": "H3",
+              "centre": -2,
+              "radius": 7,
+              "weight": 18
+            },
+            {
+              "id": "H4",
+              "centre": 0,
+              "radius": 10,
+              "weight": 22
+            },
+            {
+              "id": "H5",
+              "centre": 2,
+              "radius": 8,
+              "weight": 14
+            },
+            {
+              "id": "H6",
+              "centre": 6,
+              "radius": 7,
+              "weight": 11
+            },
+            {
+              "id": "H7",
+              "centre": 8,
+              "radius": 6,
+              "weight": 7
+            }
+          ]
+        },
+        "modelInfo": {
+          "version": "logit-1",
+          "features": [
+            "bias",
+            "cloud",
+            "humidity",
+            "wind"
+          ],
+          "divisors": [
+            1,
+            100,
+            100,
+            25
+          ],
+          "split": {
+            "fit": "nights 1-90",
+            "test": "nights 91-120"
+          },
+          "seed": 301,
+          "brier": 0.17554924038273875,
+          "trainingRows": 1080
+        },
+        "forecasts": {
+          "Astore": 0.9285835851582367,
+          "Bannu": 0.8817080635951409,
+          "Chitral": 0.8842723560459139,
+          "Dadu": 0.790692259030846,
+          "Eagle": 0.932216540924585,
+          "Fateh": 0.7902926426257858,
+          "Gul": 0.7199474697113182,
+          "Haro": 0.5359867543657901,
+          "Indus": 0.320519040786274,
+          "Jhelum": 0.4261669994772668,
+          "Kaghan": 0.8850950561636147,
+          "Loralai": 0.7136226787596958
+        }
+      },
+      "at": "2026-12-31T08:58:15.535Z",
+      "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+      "modelVersion": "logit-1"
+    },
+    {
+      "seq": 12,
+      "campaign": "meridian-rehearsal",
+      "version": 4,
+      "actor": "observer",
+      "key": "05f4234d-0aac-453d-859d-64db12bc6623",
+      "command": {
+        "key": "05f4234d-0aac-453d-859d-64db12bc6623",
+        "version": 3,
+        "action": "report",
+        "station": "Dadu",
+        "kind": "HIT",
+        "revision": 1,
+        "start": -1490,
+        "end": 10
+      },
+      "snapshot": {
+        "phase": "Live",
+        "version": 4,
+        "sites": [
+          "Bannu",
+          "Dadu",
+          "Gul",
+          "Jhelum",
+          "Kaghan"
+        ],
+        "reports": [
+          {
+            "station": "Bannu",
+            "kind": "MISS",
+            "revision": 1
+          },
+          {
+            "station": "Dadu",
+            "kind": "HIT",
+            "revision": 1,
+            "start": -1490,
+            "end": 10
+          }
+        ],
+        "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+        "modelVersion": "logit-1",
+        "catalogue": {
+          "speed": 8,
+          "budget": 14,
+          "limit": 5,
+          "stations": [
+            {
+              "id": "Astore",
+              "x": -11,
+              "y": -17,
+              "zone": "W",
+              "cost": 2,
+              "clock": 40,
+              "cloud": 0,
+              "humidity": 65,
+              "wind": 9
+            },
+            {
+              "id": "Bannu",
+              "x": 6,
+              "y": -13,
+              "zone": "W",
+              "cost": 3,
+              "clock": -80,
+              "cloud": 4,
+              "humidity": 47,
+              "wind": 19
+            },
+            {
+              "id": "Chitral",
+              "x": 0,
+              "y": -10,
+              "zone": "C",
+              "cost": 4,
+              "clock": 160,
+              "cloud": 14,
+              "humidity": 45,
+              "wind": 10
+            },
+            {
+              "id": "Dadu",
+              "x": -6,
+              "y": -8,
+              "zone": "C",
+              "cost": 2,
+              "clock": 0,
+              "cloud": 30,
+              "humidity": 52,
+              "wind": 7
+            },
+            {
+              "id": "Eagle",
+              "x": 11,
+              "y": -5,
+              "zone": "W",
+              "cost": 5,
+              "clock": -30,
+              "cloud": 10,
+              "humidity": 50,
+              "wind": 2
+            },
+            {
+              "id": "Fateh",
+              "x": 5,
+              "y": -2,
+              "zone": "E",
+              "cost": 3,
+              "clock": 110,
+              "cloud": 38,
+              "humidity": 21,
+              "wind": 6
+            },
+            {
+              "id": "Gul",
+              "x": -1,
+              "y": 0,
+              "zone": "C",
+              "cost": 2,
+              "clock": 50,
+              "cloud": 35,
+              "humidity": 29,
+              "wind": 14
+            },
+            {
+              "id": "Haro",
+              "x": -7,
+              "y": 2,
+              "zone": "E",
+              "cost": 5,
+              "clock": -60,
+              "cloud": 63,
+              "humidity": 41,
+              "wind": 1
+            },
+            {
+              "id": "Indus",
+              "x": 10,
+              "y": 5,
+              "zone": "N",
+              "cost": 4,
+              "clock": 90,
+              "cloud": 61,
+              "humidity": 66,
+              "wind": 14
+            },
+            {
+              "id": "Jhelum",
+              "x": 4,
+              "y": 8,
+              "zone": "E",
+              "cost": 2,
+              "clock": 100,
+              "cloud": 73,
+              "humidity": 36,
+              "wind": 1
+            },
+            {
+              "id": "Kaghan",
+              "x": -2,
+              "y": 11,
+              "zone": "N",
+              "cost": 3,
+              "clock": -10,
+              "cloud": 0,
+              "humidity": 52,
+              "wind": 21
+            },
+            {
+              "id": "Loralai",
+              "x": -8,
+              "y": 15,
+              "zone": "N",
+              "cost": 2,
+              "clock": -70,
+              "cloud": 25,
+              "humidity": 62,
+              "wind": 17
+            }
+          ],
+          "hypotheses": [
+            {
+              "id": "H1",
+              "centre": -7,
+              "radius": 6,
+              "weight": 12
+            },
+            {
+              "id": "H2",
+              "centre": -5,
+              "radius": 9,
+              "weight": 16
+            },
+            {
+              "id": "H3",
+              "centre": -2,
+              "radius": 7,
+              "weight": 18
+            },
+            {
+              "id": "H4",
+              "centre": 0,
+              "radius": 10,
+              "weight": 22
+            },
+            {
+              "id": "H5",
+              "centre": 2,
+              "radius": 8,
+              "weight": 14
+            },
+            {
+              "id": "H6",
+              "centre": 6,
+              "radius": 7,
+              "weight": 11
+            },
+            {
+              "id": "H7",
+              "centre": 8,
+              "radius": 6,
+              "weight": 7
+            }
+          ]
+        },
+        "modelInfo": {
+          "version": "logit-1",
+          "features": [
+            "bias",
+            "cloud",
+            "humidity",
+            "wind"
+          ],
+          "divisors": [
+            1,
+            100,
+            100,
+            25
+          ],
+          "split": {
+            "fit": "nights 1-90",
+            "test": "nights 91-120"
+          },
+          "seed": 301,
+          "brier": 0.17554924038273875,
+          "trainingRows": 1080
+        },
+        "forecasts": {
+          "Astore": 0.9285835851582367,
+          "Bannu": 0.8817080635951409,
+          "Chitral": 0.8842723560459139,
+          "Dadu": 0.790692259030846,
+          "Eagle": 0.932216540924585,
+          "Fateh": 0.7902926426257858,
+          "Gul": 0.7199474697113182,
+          "Haro": 0.5359867543657901,
+          "Indus": 0.320519040786274,
+          "Jhelum": 0.4261669994772668,
+          "Kaghan": 0.8850950561636147,
+          "Loralai": 0.7136226787596958
+        }
+      },
+      "at": "2026-12-31T08:58:15.562Z",
+      "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+      "modelVersion": "logit-1"
+    }
+  ],
+  "publishedState": {
+    "phase": "Live",
+    "version": 4,
+    "sites": [
+      "Bannu",
+      "Dadu",
+      "Gul",
+      "Jhelum",
+      "Kaghan"
+    ],
+    "reports": [
+      {
+        "station": "Bannu",
+        "kind": "MISS",
+        "revision": 1
+      },
+      {
+        "station": "Dadu",
+        "kind": "HIT",
+        "revision": 1,
+        "start": -1490,
+        "end": 10
+      }
+    ],
+    "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+    "modelVersion": "logit-1",
+    "catalogue": {
+      "speed": 8,
+      "budget": 14,
+      "limit": 5,
+      "stations": [
+        {
+          "id": "Astore",
+          "x": -11,
+          "y": -17,
+          "zone": "W",
+          "cost": 2,
+          "clock": 40,
+          "cloud": 0,
+          "humidity": 65,
+          "wind": 9
+        },
+        {
+          "id": "Bannu",
+          "x": 6,
+          "y": -13,
+          "zone": "W",
+          "cost": 3,
+          "clock": -80,
+          "cloud": 4,
+          "humidity": 47,
+          "wind": 19
+        },
+        {
+          "id": "Chitral",
+          "x": 0,
+          "y": -10,
+          "zone": "C",
+          "cost": 4,
+          "clock": 160,
+          "cloud": 14,
+          "humidity": 45,
+          "wind": 10
+        },
+        {
+          "id": "Dadu",
+          "x": -6,
+          "y": -8,
+          "zone": "C",
+          "cost": 2,
+          "clock": 0,
+          "cloud": 30,
+          "humidity": 52,
+          "wind": 7
+        },
+        {
+          "id": "Eagle",
+          "x": 11,
+          "y": -5,
+          "zone": "W",
+          "cost": 5,
+          "clock": -30,
+          "cloud": 10,
+          "humidity": 50,
+          "wind": 2
+        },
+        {
+          "id": "Fateh",
+          "x": 5,
+          "y": -2,
+          "zone": "E",
+          "cost": 3,
+          "clock": 110,
+          "cloud": 38,
+          "humidity": 21,
+          "wind": 6
+        },
+        {
+          "id": "Gul",
+          "x": -1,
+          "y": 0,
+          "zone": "C",
+          "cost": 2,
+          "clock": 50,
+          "cloud": 35,
+          "humidity": 29,
+          "wind": 14
+        },
+        {
+          "id": "Haro",
+          "x": -7,
+          "y": 2,
+          "zone": "E",
+          "cost": 5,
+          "clock": -60,
+          "cloud": 63,
+          "humidity": 41,
+          "wind": 1
+        },
+        {
+          "id": "Indus",
+          "x": 10,
+          "y": 5,
+          "zone": "N",
+          "cost": 4,
+          "clock": 90,
+          "cloud": 61,
+          "humidity": 66,
+          "wind": 14
+        },
+        {
+          "id": "Jhelum",
+          "x": 4,
+          "y": 8,
+          "zone": "E",
+          "cost": 2,
+          "clock": 100,
+          "cloud": 73,
+          "humidity": 36,
+          "wind": 1
+        },
+        {
+          "id": "Kaghan",
+          "x": -2,
+          "y": 11,
+          "zone": "N",
+          "cost": 3,
+          "clock": -10,
+          "cloud": 0,
+          "humidity": 52,
+          "wind": 21
+        },
+        {
+          "id": "Loralai",
+          "x": -8,
+          "y": 15,
+          "zone": "N",
+          "cost": 2,
+          "clock": -70,
+          "cloud": 25,
+          "humidity": 62,
+          "wind": 17
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "weight": 12
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "weight": 16
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "weight": 18
+        },
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "weight": 22
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "weight": 14
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "weight": 11
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "weight": 7
+        }
+      ]
+    },
+    "modelInfo": {
+      "version": "logit-1",
+      "features": [
+        "bias",
+        "cloud",
+        "humidity",
+        "wind"
+      ],
+      "divisors": [
+        1,
+        100,
+        100,
+        25
+      ],
+      "split": {
+        "fit": "nights 1-90",
+        "test": "nights 91-120"
+      },
+      "seed": 301,
+      "brier": 0.17554924038273875,
+      "trainingRows": 1080
+    },
+    "forecasts": {
+      "Astore": 0.9285835851582367,
+      "Bannu": 0.8817080635951409,
+      "Chitral": 0.8842723560459139,
+      "Dadu": 0.790692259030846,
+      "Eagle": 0.932216540924585,
+      "Fateh": 0.7902926426257858,
+      "Gul": 0.7199474697113182,
+      "Haro": 0.5359867543657901,
+      "Indus": 0.320519040786274,
+      "Jhelum": 0.4261669994772668,
+      "Kaghan": 0.8850950561636147,
+      "Loralai": 0.7136226787596958
+    }
+  },
+  "review": {
+    "catalogueHash": "ca94ce8fe2b21cf0d6986bad96dd790b717382aa16eeddae27247fc75a02b931",
+    "modelVersion": "logit-1",
+    "ranking": [
+      {
+        "id": "H4",
+        "centre": 0,
+        "radius": 10,
+        "weight": 22,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.9775530599495109,
+            "logLikelihood": -0.022702707317519465
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.9775530599495109,
+            "logLikelihood": -0.022702707317519465
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Gul",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          }
+        ],
+        "p": 0.9982154691919074
+      },
+      {
+        "id": "H5",
+        "centre": 2,
+        "radius": 8,
+        "weight": 14,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.8384270456254469,
+            "logLikelihood": -0.17622770731751947
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Gul",
+            "likelihood": 0.13421628577254413,
+            "logLikelihood": -2.0083027073175193
+          }
+        ],
+        "p": 0.0015265934230644128
+      },
+      {
+        "id": "H1",
+        "centre": -7,
+        "radius": 6,
+        "weight": 12,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.9751122296088287,
+            "logLikelihood": -0.025202707317519467
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Gul",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          }
+        ],
+        "p": 0.00022677266347928698
+      },
+      {
+        "id": "H3",
+        "centre": -2,
+        "radius": 7,
+        "weight": 18,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.10458786919901349,
+            "logLikelihood": -2.2577277073175197
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Gul",
+            "likelihood": 0.0143611633226382,
+            "logLikelihood": -4.243227707317519
+          }
+        ],
+        "p": 0.00002619800962608998
+      },
+      {
+        "id": "H7",
+        "centre": 8,
+        "radius": 6,
+        "weight": 7,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.9775530599495109,
+            "logLikelihood": -0.022702707317519465
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Gul",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          }
+        ],
+        "p": 0.0000027064321951604903
+      },
+      {
+        "id": "H2",
+        "centre": -5,
+        "radius": 9,
+        "weight": 16,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.08709744694533458,
+            "logLikelihood": -2.4407277073175195
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Gul",
+            "likelihood": 0.08201708438031474,
+            "logLikelihood": -2.5008277073175194
+          }
+        ],
+        "p": 0.000002260260575755072
+      },
+      {
+        "id": "H6",
+        "centre": 6,
+        "radius": 7,
+        "weight": 11,
+        "factors": [
+          {
+            "station": "Bannu",
+            "likelihood": 0.98,
+            "logLikelihood": -0.020202707317519466
+          },
+          {
+            "station": "Dadu",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Jhelum",
+            "likelihood": 0.7670312714555452,
+            "logLikelihood": -0.26522770731751943
+          },
+          {
+            "station": "Kaghan",
+            "likelihood": 0.02,
+            "logLikelihood": -3.912023005428146
+          },
+          {
+            "station": "Gul",
+            "likelihood": 1.1478239628118238e-7,
+            "logLikelihood": -15.98022770731752
+          }
+        ],
+        "p": 1.9151809732560673e-11
+      }
+    ],
+    "clear": 5,
+    "sumP": 0.9999999999999998,
+    "verdict": "H4",
+    "correctedReadings": [
+      {
+        "station": "Bannu",
+        "kind": "MISS",
+        "revision": 1,
+        "clock": -80,
+        "correctedStart": null,
+        "correctedEnd": null
+      },
+      {
+        "station": "Dadu",
+        "kind": "HIT",
+        "revision": 1,
+        "start": -1490,
+        "end": 10,
+        "clock": 0,
+        "correctedStart": -1490,
+        "correctedEnd": 10
+      },
+      {
+        "station": "Jhelum",
+        "kind": "HIT",
+        "revision": 1,
+        "start": -140,
+        "end": 1340,
+        "clock": 100,
+        "correctedStart": -240,
+        "correctedEnd": 1240
+      },
+      {
+        "station": "Kaghan",
+        "kind": "MISS",
+        "revision": 1,
+        "clock": -10,
+        "correctedStart": null,
+        "correctedEnd": null
+      },
+      {
+        "station": "Gul",
+        "kind": "HIT",
+        "revision": 2,
+        "start": -1325,
+        "end": 1175,
+        "clock": 50,
+        "correctedStart": -1375,
+        "correctedEnd": 1125
+      }
+    ],
+    "narrative": "H4 is supported within the supplied candidate family by 5 clear readings and a 99.82% posterior probability.",
+    "pressStatement": "H4 is supported within the supplied candidate family by 5 clear readings and a 99.82% posterior probability. This is support only among the modeled hypotheses; it is not a direct physical measurement of asteroid diameter."
+  },
+  "exportedAt": "2026-12-31T09:03:23.566Z",
+  "note": "No password, bearer token, or Authorization header is stored."
+}
