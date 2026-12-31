@@ -6,7 +6,7 @@
 **Air University · CS 301 L · Fall 2026**  
 A full-stack simulation for planning telescope sites, recording field reports, and comparing possible shadow paths.
 
-[Open the private-to-public project](https://github.com/femme20/umbra-cs301l-241830) · [Read the student report](241830_CS301L_Umbra_Student_Report_Ready.pdf)
+[View the public repository](https://github.com/femme20/umbra-cs301l-241830) · [Read the student report](241830_CS301L_Umbra_Student_Report_Ready.pdf)
 
 </div>
 
